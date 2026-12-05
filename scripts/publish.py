@@ -1,11 +1,12 @@
 """Publish every queued post that is due. Run by .github/workflows/publish.yml every hour.
 
 Reads posts/*/queue.json, skips ids already in state/published.json, publishes through the
-Instagram API (Instagram Login, graph.instagram.com) and records each result in state/published.json.
+Instagram API with Unified login (graph.facebook.com, system-user token) and records each result.
 
 Environment:
   IG_USER_ID        Instagram professional account id
-  IG_ACCESS_TOKEN   long-lived Instagram user access token
+  IG_ACCESS_TOKEN   system-user access token from "API setup with Unified login" (set to never expire)
+  IG_API_HOST       default graph.facebook.com (graph.instagram.com for the older Instagram-login tokens)
   GITHUB_REPOSITORY owner/repo (set by GitHub Actions; images are served from raw.githubusercontent.com)
   IMAGE_BRANCH      branch the images are read from (default: main)
   IG_API_VERSION    default v25.0
@@ -67,10 +68,10 @@ def due_items(now, state, max_late, errors=None):
 
 
 class IG:
-    def __init__(self, user_id, token, version):
+    def __init__(self, user_id, token, version, host="graph.facebook.com"):
         import requests
         self.s = requests.Session()
-        self.base = f"https://graph.instagram.com/{version}"
+        self.base = f"https://{host}/{version}"
         self.user, self.token = user_id, token
 
     def _call(self, method, path, **params):
@@ -118,6 +119,17 @@ def main():
             save(LAST_RUN, {"at": dt.datetime.now(dt.timezone.utc).isoformat(), "result": result,
                             "connected": connected, "failures": failures})
 
+    if connected:  # cheap check that Instagram accepts the keys; posts nothing
+        try:
+            me = IG(env("IG_USER_ID"), env("IG_ACCESS_TOKEN"), env("IG_API_VERSION", "v25.0"),
+                    env("IG_API_HOST", "graph.facebook.com"))._call("GET", env("IG_USER_ID"), fields="username")
+            print(f"Connected to Instagram as @{me.get('username')}")
+        except Exception as e:
+            print(f"Instagram rejected the keys: {scrub(str(e))}")
+            connected = False
+            if dry:
+                sys.exit(1)
+
     if not todo:
         print("Nothing due.")
         finish("nothing due")
@@ -132,12 +144,13 @@ def main():
         return
 
     if not connected:
-        print("Instagram is not connected yet (IG_USER_ID / IG_ACCESS_TOKEN secrets missing). Nothing published.")
+        print("Instagram is not connected (secrets missing or rejected). Nothing published.")
         for item in todo:
             errors[item["id"]] = {"kind": "failed", "at": now.isoformat(), "message": "Instagram is not connected yet."}
         finish("not connected", len(todo))
         return
-    ig = IG(env("IG_USER_ID", required=True), env("IG_ACCESS_TOKEN", required=True), env("IG_API_VERSION", "v25.0"))
+    ig = IG(env("IG_USER_ID", required=True), env("IG_ACCESS_TOKEN", required=True), env("IG_API_VERSION", "v25.0"),
+            env("IG_API_HOST", "graph.facebook.com"))
     failures = 0
     for item in todo:
         try:

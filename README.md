@@ -31,21 +31,16 @@ Times are Madrid time. If a PR isn't merged by Monday morning, that week's posts
 | `state/` | What has been published, errors, last run (written by the workflow) |
 
 ## Connect Instagram (one time)
-Automatic **Stories** only work on a **Business** account (Creator accounts can't publish Stories through the API).
+Uses Meta's **Instagram API with Unified login**: no Facebook Page needed, and the token never expires. Automatic **Stories** only work on a **Business** account.
 
 1. In the Instagram app: **Settings › Account type and tools › Switch to professional account › Business**.
-2. Go to [developers.facebook.com](https://developers.facebook.com/apps) › **Create app**. Pick the use case **Manage messaging & content on Instagram**.
-3. In the app: **Instagram › API setup with Instagram login**.
-   - Under **App roles › Roles**, add @nextstopc1 as an **Instagram tester**, then accept the invite in Instagram (**Settings › Website permissions › Apps and websites › Tester invites**).
-   - Back in **API setup**, section **Generate access tokens**: add the account and click **Generate token**. Log in, allow the permissions, and copy the token. It also shows the account's **Instagram user ID**.
-   - The app can stay in development mode: it only publishes to your own account.
-4. In this repo: **Settings › Secrets and variables › Actions › New repository secret**:
-   - `IG_USER_ID`: the Instagram user ID
-   - `IG_ACCESS_TOKEN`: the token
-   - `GH_PAT` (for the automatic monthly token refresh): a [fine-grained personal access token](https://github.com/settings/personal-access-tokens/new) for this repository only, with **Secrets: Read and write**.
-5. Test: **Actions › Publish due posts › Run workflow** with *dry run* ticked. The log lists what would be published.
-
-The Instagram token lasts 60 days. `Refresh Instagram token` renews it on the 1st of every month. If it ever fails, generate a new token (step 3) and update `IG_ACCESS_TOKEN`.
+2. [developers.facebook.com](https://developers.facebook.com/apps) › **Create app** › use case **Manage messaging & content on Instagram**.
+3. **Use cases › Customize › API setup with Unified login** › **+ Portfolio comercial** (business portfolio). Create a new one if you have none: name without dots or special characters, e.g. `NextStopC1`.
+4. Add @nextstopc1 to the portfolio: [Business Suite settings](https://business.facebook.com/settings) › **Accounts › Instagram accounts › Add**.
+5. Back in **API setup with Unified login**: **Create new configuration** with token type **System user**, expiration **Never**, asset **@nextstopc1**, permissions **instagram_basic** and **instagram_content_publish**. Then **Generate access token** for it and copy the token.
+6. The Instagram account ID (a long number): Business Suite settings › Accounts › Instagram accounts › @nextstopc1.
+7. In this repo: **Settings › Secrets and variables › Actions › New repository secret**: `IG_USER_ID` (the ID) and `IG_ACCESS_TOKEN` (the token).
+8. Test: **Actions › Publish due posts › Run workflow** with *dry run* ticked. The log says `Connected to Instagram as @nextstopc1` if the keys work. It posts nothing.
 
 ## Things the API can't do (manual, once)
 - **The highlight:** post the 7 images in `highlight/how-it-works/` as Stories, then add them to a highlight called "How it works" with `0-cover.jpg` as its cover.
