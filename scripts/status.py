@@ -66,7 +66,8 @@ def build():
                 st, note, link = "scheduled", "", None
             ln = re.match(r"l(\d+)-", item["id"])
             rows.append({"when": when, "line": int(ln.group(1)) if ln else 0, "kind": kind, "what": what, "status": st,
-                         "note": note, "link": link, "thumb": f"{RAW}/{item['images'][0]}", "id": item["id"]})
+                         "note": note, "link": link, "images": [f"{RAW}/{p}" for p in item["images"]],
+                         "caption": item.get("caption", "").split("\n\n#")[0], "type": item["type"], "id": item["id"]})
     rows.sort(key=lambda r: r["when"])
 
     count = lambda s: sum(r["status"] == s for r in rows)  # noqa: E731
@@ -114,15 +115,24 @@ def build():
                       f'<td>{done}/{len(ids)} published{f" · <b class=bad-t>{bad} problem{'s' if bad > 1 else ''}</b>" if bad else ""}</td></tr>')
 
     badge = {"published": "Published", "scheduled": "Scheduled", "due": "Due", "failed": "Failed", "skipped": "Skipped"}
-    post_rows = ""
+    days, post_html = {}, ""
     for r in rows:
-        what = esc(r["what"])
-        if r["link"] and r["link"].startswith("https://"):
-            what = f'<a href="{esc(r["link"])}">{what}</a>'
-        post_rows += (f'<tr data-s="{r["status"]}"><td><img loading="lazy" src="{esc(r["thumb"])}" alt=""></td>'
-                      f'<td class="when">{fmt(r["when"])}</td><td class="num">{f"{r['line']:02d}" if r["line"] else "–"}</td><td>{esc(r["kind"])}</td>'
-                      f'<td>{what}</td><td><span class="b {r["status"]}">{badge[r["status"]]}</span>'
-                      f'{f"<div class=note>{esc(r["note"])}</div>" if r["note"] else ""}</td></tr>')
+        days.setdefault(r["when"].astimezone(TZ).date(), []).append(r)
+    for day, items in days.items():
+        cards_html = ""
+        for r in items:
+            what = esc(r["what"])
+            if r["link"] and r["link"].startswith("https://"):
+                what = f'<a href="{esc(r["link"])}">{what} ↗</a>'
+            story = " story" if r["type"] == "story" else ""
+            imgs = "".join(f'<img loading="lazy" class="slide{story}" src="{esc(u)}" alt="">' for u in r["images"])
+            cap = f'<div class="cap">{esc(r["caption"])}</div>' if r["caption"] else ""
+            note = f'<div class="note">{esc(r["note"])}</div>' if r["note"] else ""
+            cards_html += (f'<div class="post" data-s="{r["status"]}"><div class="ph"><span class="time">'
+                           f'{r["when"].astimezone(TZ).strftime("%H:%M")}</span><span class="kind">{esc(r["kind"])}</span>'
+                           f'<span class="what">{what}</span><span class="b {r["status"]}">{badge[r["status"]]}</span></div>'
+                           f'{note}<div class="strip">{imgs}</div>{cap}</div>')
+        post_html += (f'<section class="day" data-day><h3>{day.strftime("%A %d %B")}</h3>{cards_html}</section>')
 
     built = fmt(now)
     return f"""<!doctype html><html lang="en"><head><meta charset="utf-8">
@@ -152,6 +162,15 @@ td img{{width:44px;height:55px;object-fit:cover;object-position:top;border-radiu
 .filters button{{border:1px solid var(--rule);background:#fff;border-radius:999px;padding:6px 14px;font:inherit;cursor:pointer}}
 .filters button[aria-pressed=true]{{background:var(--ink);color:#fff;border-color:var(--ink)}}
 a{{color:var(--blue)}}
+.day h3{{font-size:15px;margin:26px 0 10px;color:var(--mute);text-transform:uppercase;letter-spacing:1px}}
+.post{{background:#fff;border-radius:14px;padding:14px 16px;margin-bottom:12px}}
+.ph{{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin-bottom:10px}}
+.time{{font-weight:700;font-variant-numeric:tabular-nums}}.kind{{color:var(--mute)}}.what{{font-weight:600}}
+.strip{{display:flex;gap:10px;overflow-x:auto;padding-bottom:6px;scroll-snap-type:x mandatory}}
+.slide{{height:340px;width:auto;aspect-ratio:4/5;border-radius:10px;flex-shrink:0;scroll-snap-align:start;background:var(--paper)}}
+.slide.story{{aspect-ratio:9/16}}
+@media (max-width:600px){{.slide{{height:300px}}}}
+.cap{{white-space:pre-wrap;color:var(--mute);font-size:14px;margin-top:8px;max-width:640px}}
 </style></head><body><div class="wrap">
 <h1>Next Stop <span>C1</span> · Publishing</h1>
 <div class="sub">Updated {built} (Madrid time) · {esc(runway)}</div>
@@ -164,11 +183,12 @@ a{{color:var(--blue)}}
 <button type="button" data-f="upcoming" aria-pressed="true">Upcoming</button>
 <button type="button" data-f="published" aria-pressed="false">Published</button>
 <button type="button" data-f="problems" aria-pressed="false">Problems ({problems})</button></div>
-<div class="box"><table><thead><tr><th></th><th>When</th><th>Line</th><th>Type</th><th>What</th><th>Status</th></tr></thead><tbody id="posts">{post_rows or '<tr><td colspan=6>Nothing in the queue.</td></tr>'}</tbody></table></div>
+<div id="posts">{post_html or '<p>Nothing in the queue.</p>'}</div>
 </div>
 <script>
 const groups={{all:null,upcoming:['scheduled','due'],published:['published'],problems:['failed','skipped']}};
-function show(f){{document.querySelectorAll('#posts tr[data-s]').forEach(tr=>{{tr.hidden=!!groups[f]&&!groups[f].includes(tr.dataset.s)}});
+function show(f){{document.querySelectorAll('#posts .post').forEach(p=>{{p.hidden=!!groups[f]&&!groups[f].includes(p.dataset.s)}});
+document.querySelectorAll('#posts .day').forEach(d=>{{d.hidden=![...d.querySelectorAll('.post')].some(p=>!p.hidden)}});
 document.querySelectorAll('.filters button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.f===f))}}
 document.querySelectorAll('.filters button').forEach(b=>b.addEventListener('click',()=>show(b.dataset.f)));show('upcoming');
 </script></body></html>"""
