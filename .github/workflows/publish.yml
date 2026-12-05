@@ -47,7 +47,7 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           OWNER: ${{ github.repository_owner }}
-          NOTIFY_PUBLISHED: ${{ vars.NOTIFY_PUBLISHED || '0' }}
+          NOTIFY_PUBLISHED: "1"
         run: python scripts/notify.py
       - name: Save what was published
         if: always()
