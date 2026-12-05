@@ -1,0 +1,29 @@
+name: Export old posts (read-only)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Export
+        env:
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+        run: python scripts/export_media.py
+      - name: Save the export
+        run: |
+          git config user.name "nextstopc1-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add archive
+          git commit -m "Export old Instagram posts" || echo "nothing new"
+          git pull --rebase -q && git push
