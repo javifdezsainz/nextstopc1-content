@@ -3,7 +3,7 @@
 Everything behind [@nextstopc1](https://www.instagram.com/nextstopc1/): one useful C1 word a day for B2 learners.
 
 ## How it runs
-1. **Every Wednesday** a scheduled Claude task writes next week's line (6 words, story, quiz, recall Stories), renders all the images and opens a **pull request** called `Line NN · <theme>`.
+1. **Every Wednesday** a scheduled Claude task picks next week's words from the **word list** (Accepted first), writes the line (6 words, story, quiz, recall Stories), renders all the images and opens a **pull request** called `Line NN · <theme>`.
 2. **You review the PR** (the preview image shows every card) and **merge it**. Merging is the approval. Comment on the PR if you want changes.
 3. **GitHub Actions publishes** every post at its time (`Publish due posts` workflow, runs hourly) and records it in `state/published.json`.
 
@@ -15,6 +15,11 @@ Everything behind [@nextstopc1](https://www.instagram.com/nextstopc1/): one usef
 
 Times are Madrid time. If a PR isn't merged by Monday morning, that week's posts are skipped after 12 hours, never published late in a burst.
 
+## Dashboards
+- **Publishing dashboard:** `https://javifdezsainz.github.io/nextstopc1-content/`. Published, scheduled and failed posts with the error, the next post, whether Instagram is connected, and the last run. Rebuilt every hour and after every merge. It's public, like the posts themselves; it never shows keys or tokens.
+  One-time setup: **Settings › Pages › Build and deployment › Source: GitHub Actions**.
+- **Word list:** the Claude Sheet [Next Stop C1 — Word list](https://claude.ai/artifact/QKNrjMWpUwiVxcixpKa316). Mark words Accepted or Rejected, or add your own as Accepted. The weekly run builds each week from Accepted words and adds new Proposed ones.
+
 ## Folders
 | Path | What |
 |---|---|
@@ -22,8 +27,8 @@ Times are Madrid time. If a PR isn't merged by Monday morning, that week's posts
 | `posts/line-NN/` | Rendered images + `queue.json` (what goes out when) |
 | `highlight/how-it-works/` | The 7 "How it works" Story frames for the profile highlight |
 | `docs/content-guide.md` | Rules for choosing words and writing content |
-| `scripts/` | `render.py` (images), `publish.py` (Instagram), `validate.py` (checks), `highlight.py` |
-| `state/published.json` | What has been published (written by the workflow) |
+| `scripts/` | `render.py` (images), `publish.py` (Instagram), `status.py` (dashboard), `validate.py` (checks), `highlight.py` |
+| `state/` | What has been published, errors, last run (written by the workflow) |
 
 ## Connect Instagram (one time)
 Automatic **Stories** only work on a **Business** account (Creator accounts can't publish Stories through the API).

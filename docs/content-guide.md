@@ -24,6 +24,25 @@ Line 1 has no quiz. For line N: if N > 1 and (N − 1) % 4 == 0 → super quiz o
 
 Group the six around one **theme** people live: busy weeks, disagreeing politely, giving feedback, making plans, small talk, complaining politely, money, feelings at work, hedging, agreeing, apologising, travel problems… Mix parts of speech (adjectives, verbs, phrasal verbs, a noun or expression).
 
+## The word list (Claude Sheet)
+Javi manages words in the Claude Sheet **Next Stop C1 — Word list**: https://claude.ai/artifact/QKNrjMWpUwiVxcixpKa316 (Sheet id `bcd30c12-291d-4856-aba8-8a911973f435`, sheet `Words`, columns: Word · Status · Type · Instead of (B2) · Theme · Line · Week of · Notes). Read and write it with the Claude Docs connector (its guide, `topic.sheets`).
+
+| Status | Set by | Meaning |
+|---|---|---|
+| Proposed | Claude | A suggestion waiting for Javi |
+| Accepted | Javi | Use it in an upcoming line |
+| Rejected | Javi | Never use it. Read the Notes and avoid similar words |
+| Scheduled | Claude | In a line's PR: fill Line and Week of |
+| Published | Claude | Its week has gone out |
+
+Each weekly run:
+1. Build the line from **Accepted** words first, grouped by theme. Only if fewer than 6 fit one theme, fill the gap with new words that pass the tests below, and say so in the PR.
+2. Never use a Rejected word.
+3. Set the chosen words to Scheduled with Line and Week of (add rows for any new words).
+4. Set Scheduled words whose week has fully passed and whose line is on `main` to Published.
+5. Add about 6 new **Proposed** words (with Type, Instead of and Theme), ideally a full theme for a future line.
+6. Add rows at the bottom of the table and only change the cells above. Never delete or reorder Javi's rows.
+
 ## Fields for each word (see content/lines/line-01.json)
 Markup: `[[target]]` yellow highlight · `~~plain B2 word~~` struck through · `{key part}` blue · `**bold**`.
 

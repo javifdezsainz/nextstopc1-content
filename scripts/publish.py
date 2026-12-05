@@ -21,6 +21,23 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 STATE = ROOT / "state" / "published.json"
+ERRORS = ROOT / "state" / "errors.json"      # last problem per post id (failed or skipped)
+LAST_RUN = ROOT / "state" / "last_run.json"  # when the workflow last ran and how it went
+
+
+def save(path, data):
+    path.parent.mkdir(exist_ok=True)
+    path.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n")
+
+
+def scrub(text):
+    """Never let the token reach a log or the public status page."""
+    tok = os.environ.get("IG_ACCESS_TOKEN")
+    return text.replace(tok, "***") if tok else text
+
+
+def load(path):
+    return json.loads(path.read_text()) if path.exists() else {}
 
 
 def env(name, default=None, required=False):
@@ -30,7 +47,7 @@ def env(name, default=None, required=False):
     return v
 
 
-def due_items(now, state, max_late):
+def due_items(now, state, max_late, errors=None):
     items = []
     for qf in sorted(ROOT.glob("posts/*/queue.json")):
         for item in json.loads(qf.read_text()):
@@ -41,6 +58,9 @@ def due_items(now, state, max_late):
                 continue
             if now - when > dt.timedelta(hours=max_late):
                 print(f"SKIP {item['id']}: {now - when} late (over {max_late}h)")
+                if errors is not None and errors.get(item["id"], {}).get("kind") != "skipped":
+                    errors[item["id"]] = {"kind": "skipped", "at": now.isoformat(),
+                                          "message": f"Not published: it was more than {max_late} hours late (was the week merged in time?)"}
                 continue
             items.append((when, item))
     return [i for _, i in sorted(items, key=lambda x: x[0])]
@@ -75,17 +95,32 @@ class IG:
     def publish(self, cid):
         return self._call("POST", f"{self.user}/media_publish", creation_id=cid)["id"]
 
+    def permalink(self, media_id):
+        try:
+            return self._call("GET", media_id, fields="permalink").get("permalink")
+        except Exception:
+            return None
+
 
 def main():
     dry = env("DRY_RUN") == "1"
     repo = env("GITHUB_REPOSITORY", required=not dry) or "OWNER/REPO"
     branch = env("IMAGE_BRANCH", "main")
     url = lambda p: f"https://raw.githubusercontent.com/{repo}/{branch}/{p}"  # noqa: E731
-    state = json.loads(STATE.read_text()) if STATE.exists() else {}
+    state, errors = load(STATE), load(ERRORS)
     now = dt.datetime.now(dt.timezone.utc)
-    todo = due_items(now, state, int(env("MAX_LATE_HOURS", "12")))
+    connected = bool(env("IG_USER_ID") and env("IG_ACCESS_TOKEN"))
+    todo = due_items(now, state, int(env("MAX_LATE_HOURS", "12")), None if dry else errors)
+
+    def finish(result, failures=0):
+        if not dry:
+            save(ERRORS, errors)
+            save(LAST_RUN, {"at": dt.datetime.now(dt.timezone.utc).isoformat(), "result": result,
+                            "connected": connected, "failures": failures})
+
     if not todo:
         print("Nothing due.")
+        finish("nothing due")
         return
     for item in todo:
         missing = [p for p in item["images"] if not (ROOT / p).exists()]
@@ -96,8 +131,11 @@ def main():
     if dry:
         return
 
-    if not (env("IG_USER_ID") and env("IG_ACCESS_TOKEN")):
+    if not connected:
         print("Instagram is not connected yet (IG_USER_ID / IG_ACCESS_TOKEN secrets missing). Nothing published.")
+        for item in todo:
+            errors[item["id"]] = {"kind": "failed", "at": now.isoformat(), "message": "Instagram is not connected yet."}
+        finish("not connected", len(todo))
         return
     ig = IG(env("IG_USER_ID", required=True), env("IG_ACCESS_TOKEN", required=True), env("IG_API_VERSION", "v25.0"))
     failures = 0
@@ -111,13 +149,16 @@ def main():
             else:
                 cid = ig.container(image_url=url(item["images"][0]), caption=item.get("caption", ""))
             media_id = ig.publish(cid)
-            state[item["id"]] = {"media_id": media_id, "published_at": dt.datetime.now(dt.timezone.utc).isoformat()}
-            STATE.parent.mkdir(exist_ok=True)
-            STATE.write_text(json.dumps(state, indent=2) + "\n")
+            state[item["id"]] = {"media_id": media_id, "published_at": dt.datetime.now(dt.timezone.utc).isoformat(),
+                                  "permalink": ig.permalink(media_id)}
+            save(STATE, state)
+            errors.pop(item["id"], None)
             print(f"OK {item['id']} -> {media_id}")
         except Exception as e:  # keep going; a failed item is retried next run
             failures += 1
-            print(f"FAIL {item['id']}: {e}")
+            errors[item["id"]] = {"kind": "failed", "at": dt.datetime.now(dt.timezone.utc).isoformat(), "message": scrub(str(e))[:400]}
+            print(f"FAIL {item['id']}: {scrub(str(e))}")
+    finish("ok" if not failures else "some posts failed", failures)
     if failures:
         sys.exit(1)
 
