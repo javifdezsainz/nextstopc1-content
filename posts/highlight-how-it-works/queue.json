@@ -1,0 +1,50 @@
+[
+  {
+    "id": "hl-how-1",
+    "type": "story",
+    "publish_at": "2026-12-05T13:15:00+01:00",
+    "images": [
+      "highlight/how-it-works/1-welcome.jpg"
+    ]
+  },
+  {
+    "id": "hl-how-2",
+    "type": "story",
+    "publish_at": "2026-12-05T13:15:01+01:00",
+    "images": [
+      "highlight/how-it-works/2-your-week.jpg"
+    ]
+  },
+  {
+    "id": "hl-how-3",
+    "type": "story",
+    "publish_at": "2026-12-05T13:15:02+01:00",
+    "images": [
+      "highlight/how-it-works/3-how-to-ride.jpg"
+    ]
+  },
+  {
+    "id": "hl-how-4",
+    "type": "story",
+    "publish_at": "2026-12-05T13:15:03+01:00",
+    "images": [
+      "highlight/how-it-works/4-sunday.jpg"
+    ]
+  },
+  {
+    "id": "hl-how-5",
+    "type": "story",
+    "publish_at": "2026-12-05T13:15:04+01:00",
+    "images": [
+      "highlight/how-it-works/5-monthly.jpg"
+    ]
+  },
+  {
+    "id": "hl-how-6",
+    "type": "story",
+    "publish_at": "2026-12-05T13:15:05+01:00",
+    "images": [
+      "highlight/how-it-works/6-get-the-most.jpg"
+    ]
+  }
+]
