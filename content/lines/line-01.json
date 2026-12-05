@@ -1,0 +1,270 @@
+{
+  "line": 1,
+  "theme": "Busy weeks",
+  "week_start": "2026-12-14",
+  "words": [
+    {
+      "word": "swamped",
+      "pos": "adjective",
+      "ipa_uk": "/swɒmpt/",
+      "ipa_us": "/swɑːmpt/",
+      "replaces": "very busy",
+      "hook": "You already know ~~very busy~~. This is what people actually say when there's [[too much to do]].",
+      "sentences": [
+        "Sorry I didn't reply. I've been [[swamped]] all week.",
+        "We're [[swamped with]] orders before Christmas.",
+        "Can we move the call? I'm a bit [[swamped]] today."
+      ],
+      "meanings": [
+        {"label": "Meaning", "text": "Having so much work or so many things to deal with that you can't keep up."},
+        {"label": "Pattern", "text": "be swamped **with** something: swamped with work, emails, requests."},
+        {"label": "Where to use it", "text": "Neutral to informal. Perfect for messages, meetings and chats with colleagues."}
+      ],
+      "nuance": {
+        "title": "busy · swamped · snowed under",
+        "subtitle": "From a lot to do to buried in work.",
+        "rows": [
+          {"word": "busy", "desc": "You have things to do. Neutral, and overused.", "example": "I'm busy this afternoon.", "level": 1},
+          {"word": "swamped", "desc": "Too much to do, arriving faster than you can handle.", "example": "I'm swamped with emails.", "level": 2},
+          {"word": "snowed under", "desc": "Completely buried in work. Very informal, British.", "example": "I'm snowed under until Friday.", "level": 3}
+        ],
+        "upgrade": {"b2": "I'm very busy, sorry.", "c1": "I'm completely [[swamped]] at the moment."}
+      },
+      "collocations": [
+        {"main": "{completely} swamped", "rest": "also: absolutely, totally swamped"},
+        {"main": "swamped {with} work", "rest": "also: with emails, calls, requests"},
+        {"main": "{get} swamped", "rest": "Things got crazy and we got swamped."},
+        {"main": "{a bit} swamped", "rest": "the soft version, polite when you say no"}
+      ],
+      "your_turn": "Write one sentence with [[swamped]] about your week. What are you swamped with?",
+      "recall": {
+        "question": "Which one sounds natural?",
+        "a": "I'm swamped of work this week.",
+        "b": "I'm swamped with work this week.",
+        "answer": "B",
+        "why": "We say swamped **with** something, never swamped of."
+      },
+      "caption": "Stop 1: swamped 🚇\n\nFor when \"very busy\" isn't enough. Read the three sentences, guess the meaning in the comments, then swipe to check.\n\nWhat are you swamped with this week?"
+    },
+    {
+      "word": "hectic",
+      "pos": "adjective",
+      "ipa_uk": "/ˈhektɪk/",
+      "ipa_us": "/ˈhektɪk/",
+      "replaces": "crazy, very busy (a day, a week)",
+      "hook": "A ~~crazy~~ day? A ~~very busy~~ week? Here's how to describe [[the time itself]].",
+      "sentences": [
+        "It's been a [[hectic]] week. I really need the weekend.",
+        "Mornings are [[hectic]] in our house: two kids, one bathroom.",
+        "Things are a bit [[hectic]] at work right now, but it'll calm down."
+      ],
+      "meanings": [
+        {"label": "Meaning", "text": "Full of activity, with lots happening fast and no time to stop."},
+        {"label": "Key difference", "text": "Hectic describes a time, a place or a schedule. **You** are swamped; your **day** is hectic."},
+        {"label": "Opposite", "text": "quiet, calm, relaxed: a quiet week, a relaxed morning."}
+      ],
+      "nuance": {
+        "title": "busy · hectic · chaotic",
+        "subtitle": "How out of control does it feel?",
+        "rows": [
+          {"word": "busy", "desc": "Lots to do, but under control.", "example": "A busy day at the office.", "level": 1},
+          {"word": "hectic", "desc": "Fast and rushed, with no time to breathe.", "example": "A hectic schedule.", "level": 2},
+          {"word": "chaotic", "desc": "Disorganised. Nobody is in control.", "example": "The airport was chaotic.", "level": 3}
+        ],
+        "upgrade": {"b2": "My week was very busy and crazy.", "c1": "It's been a really [[hectic]] week."}
+      },
+      "collocations": [
+        {"main": "a hectic {week}", "rest": "also: day, schedule, morning"},
+        {"main": "{pretty} hectic", "rest": "also: a bit, quite, really hectic"},
+        {"main": "things are hectic {at work}", "rest": "the most common way to say it"},
+        {"main": "a hectic {pace}", "rest": "also: a hectic lifestyle, hectic city life"}
+      ],
+      "your_turn": "Describe your most [[hectic]] day this week in one sentence.",
+      "recall": {
+        "question": "Which one is correct?",
+        "a": "I'm hectic today.",
+        "b": "Today is hectic.",
+        "answer": "B",
+        "why": "Hectic describes a day, a week or a schedule, not a person. A person is **swamped**."
+      },
+      "caption": "Stop 2: hectic 🚇\n\nYesterday you were swamped. Today: how to describe the day itself. Guess the meaning in the comments before you swipe.\n\nHow hectic was your week, from 1 to 10?"
+    },
+    {
+      "word": "juggle",
+      "pos": "verb",
+      "ipa_uk": "/ˈdʒʌɡl/",
+      "ipa_us": "/ˈdʒʌɡl/",
+      "replaces": "do many things at the same time",
+      "hook": "Stop saying ~~do many things at the same time~~. One verb does it, and you can picture it.",
+      "sentences": [
+        "She's [[juggling]] a full-time job and a master's degree.",
+        "I'm [[juggling]] three projects at the moment.",
+        "It's hard to [[juggle]] work and family when the kids are small."
+      ],
+      "meanings": [
+        {"label": "Literal", "text": "To keep several balls in the air by throwing and catching them."},
+        {"label": "Figurative", "text": "To manage several jobs or responsibilities at the same time, often with some difficulty."},
+        {"label": "Pattern", "text": "juggle A **and** B · juggle A **with** B · juggle several things"}
+      ],
+      "nuance": {
+        "title": "multitask · juggle · stretched thin",
+        "subtitle": "How well is it going?",
+        "rows": [
+          {"word": "multitask", "desc": "Do several things at once. Neutral, a bit technical.", "example": "I can't multitask in meetings.", "level": 1},
+          {"word": "juggle", "desc": "Manage several responsibilities, with real effort.", "example": "I'm juggling work and a new baby.", "level": 2},
+          {"word": "stretched thin", "desc": "Doing so much that nothing gets enough attention.", "example": "The team is stretched thin.", "level": 3}
+        ],
+        "upgrade": {"b2": "I do many things at the same time.", "c1": "I'm [[juggling]] a lot right now."}
+      },
+      "collocations": [
+        {"main": "juggle work {and family}", "rest": "also: work and study, two jobs"},
+        {"main": "juggle {priorities}", "rest": "also: commitments, responsibilities"},
+        {"main": "a {juggling act}", "rest": "It's a constant juggling act."},
+        {"main": "juggle {several projects}", "rest": "also: clients, deadlines"}
+      ],
+      "your_turn": "What are you [[juggling]] right now? Write one sentence.",
+      "recall": {
+        "question": "Which one uses it naturally?",
+        "a": "I'm juggling my job and my studies.",
+        "b": "I'm juggling to finish the report.",
+        "answer": "A",
+        "why": "You juggle **things**: jobs, projects, responsibilities. The verb needs an object."
+      },
+      "caption": "Stop 3: juggle 🚇\n\nNo circus required. Read the three sentences and guess the meaning in the comments before you swipe.\n\nWhat are you juggling right now?"
+    },
+    {
+      "word": "catch up on",
+      "pos": "phrasal verb",
+      "ipa_uk": "/ˌkætʃ ˈʌp ɒn/",
+      "ipa_us": "/ˌkætʃ ˈʌp ɑːn/",
+      "cover_size": 190,
+      "replaces": "do the things I didn't have time to do",
+      "hook": "Behind on emails? Missed a series? Stop saying ~~do the things I didn't do~~.",
+      "sentences": [
+        "I'm spending Saturday [[catching up on]] emails.",
+        "I need to [[catch up on]] sleep after this week.",
+        "Let's grab a coffee and [[catch up]]. It's been ages!"
+      ],
+      "meanings": [
+        {"label": "With on", "text": "To do something you didn't have time for before: work, emails, sleep, a series."},
+        {"label": "Without on", "text": "catch up (with someone): to talk to a friend you haven't seen for a while."},
+        {"label": "Noun", "text": "a catch-up: an informal chat or meeting. Let's have a quick catch-up."}
+      ],
+      "nuance": {
+        "title": "catch up on · catch up with · keep up",
+        "subtitle": "Three phrasal verbs people mix up all the time.",
+        "rows": [
+          {"word": "catch up on", "desc": "Do the things you were behind on.", "example": "I caught up on my emails.", "level": 0},
+          {"word": "catch up with", "desc": "Reach someone ahead of you, or chat with a friend.", "example": "I'll catch up with you later.", "level": 0},
+          {"word": "keep up with", "desc": "Stay at the same speed, so you don't fall behind.", "example": "I can't keep up with all these emails.", "level": 0}
+        ],
+        "upgrade": {"b2": "On Saturday I'll do the work I didn't do.", "c1": "On Saturday I'll [[catch up on]] some work."}
+      },
+      "collocations": [
+        {"main": "catch up on {sleep}", "rest": "after a hectic week"},
+        {"main": "catch up on {emails}", "rest": "also: work, admin, paperwork"},
+        {"main": "catch up on {the news}", "rest": "also: a series, some reading"},
+        {"main": "have a {quick catch-up}", "rest": "an informal meeting or chat"}
+      ],
+      "your_turn": "What do you need to [[catch up on]] this weekend?",
+      "recall": {
+        "question": "Which one is correct?",
+        "a": "I need to catch up my emails.",
+        "b": "I need to catch up on my emails.",
+        "answer": "B",
+        "why": "When you're behind on something, you catch up **on** it."
+      },
+      "caption": "Stop 4: catch up on 🚇\n\nA phrasal verb you can use today, at work and with friends. Guess the meaning in the comments first.\n\nWhat do you need to catch up on this weekend?"
+    },
+    {
+      "word": "daunting",
+      "pos": "adjective",
+      "ipa_uk": "/ˈdɔːntɪŋ/",
+      "ipa_us": "/ˈdɑːntɪŋ/",
+      "replaces": "difficult and a bit scary",
+      "hook": "When a task is ~~difficult and a bit scary~~, there's one precise word for it.",
+      "sentences": [
+        "Starting a new job in another country can be [[daunting]].",
+        "Two hundred unread emails is a [[daunting]] sight on a Monday.",
+        "The project looked [[daunting]] at first, so we broke it into small steps."
+      ],
+      "meanings": [
+        {"label": "Meaning", "text": "Making you feel slightly worried about whether you can do it."},
+        {"label": "Typical use", "text": "Tasks, challenges, numbers and first times: a daunting task, a daunting prospect."},
+        {"label": "Verb", "text": "daunt (more formal): Don't be daunted by the size of it."}
+      ],
+      "nuance": {
+        "title": "difficult · challenging · daunting",
+        "subtitle": "Which one tells us how you feel?",
+        "rows": [
+          {"word": "difficult", "desc": "Hard to do. Says nothing about feelings.", "example": "A difficult exam.", "level": 1},
+          {"word": "challenging", "desc": "Hard, but in a motivating, positive way.", "example": "A challenging new role.", "level": 2},
+          {"word": "daunting", "desc": "Hard enough to make you nervous before you start.", "example": "A daunting first week.", "level": 3}
+        ],
+        "upgrade": {"b2": "It was difficult and I was a bit scared.", "c1": "It felt [[daunting]] at first."}
+      },
+      "collocations": [
+        {"main": "a daunting {task}", "rest": "also: challenge, prospect"},
+        {"main": "{seem} daunting", "rest": "also: look, feel, sound daunting"},
+        {"main": "{a bit} daunting", "rest": "also: quite, pretty, slightly"},
+        {"main": "daunting {at first}", "rest": "usually followed by but..."}
+      ],
+      "your_turn": "What felt [[daunting]] at first but turned out fine? One sentence.",
+      "recall": {
+        "question": "Which one fits better?",
+        "a": "Moving to London alone felt daunting.",
+        "b": "The film was daunting. I laughed a lot.",
+        "answer": "A",
+        "why": "Daunting means difficult and a bit scary **before you start**. Nothing funny about it."
+      },
+      "caption": "Stop 5: daunting 🚇\n\nFor the moment before a big challenge. Read, guess in the comments, then swipe.\n\nWhat felt daunting to you at first?"
+    },
+    {
+      "word": "breather",
+      "pos": "noun",
+      "ipa_uk": "/ˈbriːðə(r)/",
+      "ipa_us": "/ˈbriːðər/",
+      "replaces": "a short rest",
+      "hook": "After a hectic week, you don't need ~~a short rest~~. You need [[a breather]].",
+      "sentences": [
+        "Let's take a ten-minute [[breather]] and come back to this.",
+        "After the launch, the team finally got a [[breather]].",
+        "I need a [[breather]] from my phone this weekend."
+      ],
+      "meanings": [
+        {"label": "Meaning", "text": "A short pause to rest or relax before you continue."},
+        {"label": "Pattern", "text": "take a breather · need a breather · a breather **from** something"},
+        {"label": "Where to use it", "text": "Informal. Great in long meetings: Shall we take a breather?"}
+      ],
+      "nuance": {
+        "title": "breather · break · time off",
+        "subtitle": "How long is the stop?",
+        "rows": [
+          {"word": "breather", "desc": "A short pause to recover, often in the middle of a task.", "example": "Let's take a breather.", "level": 1},
+          {"word": "break", "desc": "Neutral. Any length, from minutes to weeks.", "example": "A coffee break, the summer break.", "level": 2},
+          {"word": "time off", "desc": "Days away from work.", "example": "I'm taking some time off in May.", "level": 3}
+        ],
+        "upgrade": {"b2": "Can we stop for a short rest?", "c1": "Shall we take a quick [[breather]]?"}
+      },
+      "collocations": [
+        {"main": "{take} a breather", "rest": "the most common pairing"},
+        {"main": "{need} a breather", "rest": "also: could do with a breather"},
+        {"main": "a {quick} breather", "rest": "also: short, five-minute"},
+        {"main": "a breather {from}", "rest": "a breather from work, from the news"}
+      ],
+      "your_turn": "When do you most need a [[breather]] in your day?",
+      "recall": {
+        "question": "Which one sounds natural?",
+        "a": "Let's do a breather.",
+        "b": "Let's take a breather.",
+        "answer": "B",
+        "why": "We **take** a breather, just like we take a break."
+      },
+      "caption": "Stop 6: breather 🚇\n\nThe perfect word to end a hectic week. Guess the meaning, then swipe.\n\nTomorrow is Sunday review: one short story with all six words."
+    }
+  ],
+  "story": {
+    "title": "Thursday",
+    "text": "By Thursday I was completely [[swamped]]. It had been a [[hectic]] week: I was [[juggling]] two deadlines, a sick kid and a dentist appointment I'd forgotten about. On Friday morning, 214 unread emails looked [[daunting]], so I made a coffee and started at the top. By lunch, I'd [[caught up on]] everything. Then my boss walked past and said: \"You look like you need a [[breather]].\" Best thing anyone said all week."
+  }
+}
