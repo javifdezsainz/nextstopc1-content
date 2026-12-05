@@ -25,6 +25,8 @@ def esc(x):
 
 
 def label(item, lines):
+    if item["id"].startswith("hl-"):
+        return "Highlight Story", "How it works, frame " + item["id"].rsplit("-", 1)[-1]
     m = re.match(r"l(\d+)-(word|recall)(\d+)(?:-([qa]))?$", item["id"])
     n = int(item["id"][1:3])
     words = [w["word"] for w in lines.get(n, {}).get("words", [])]
@@ -62,7 +64,8 @@ def build():
                 st, note, link = "due", "Waiting for the next hourly run", None
             else:
                 st, note, link = "scheduled", "", None
-            rows.append({"when": when, "line": int(item["id"][1:3]), "kind": kind, "what": what, "status": st,
+            ln = re.match(r"l(\d+)-", item["id"])
+            rows.append({"when": when, "line": int(ln.group(1)) if ln else 0, "kind": kind, "what": what, "status": st,
                          "note": note, "link": link, "thumb": f"{RAW}/{item['images'][0]}", "id": item["id"]})
     rows.sort(key=lambda r: r["when"])
 
@@ -103,7 +106,7 @@ def build():
 
     line_rows = ""
     for n, d in sorted(lines.items(), reverse=True):
-        ids = [r for r in rows if r["line"] == n]
+        ids = [r for r in rows if r["line"] == n]  # highlight Stories (line 0) aren't part of a week
         done = sum(r["status"] == "published" for r in ids)
         bad = sum(r["status"] in ("failed", "skipped") for r in ids)
         line_rows += (f'<tr><td class="num">{n:02d}</td><td>{esc(d["theme"])}</td><td>{esc(d["week_start"])}</td>'
@@ -117,7 +120,7 @@ def build():
         if r["link"] and r["link"].startswith("https://"):
             what = f'<a href="{esc(r["link"])}">{what}</a>'
         post_rows += (f'<tr data-s="{r["status"]}"><td><img loading="lazy" src="{esc(r["thumb"])}" alt=""></td>'
-                      f'<td class="when">{fmt(r["when"])}</td><td class="num">{r["line"]:02d}</td><td>{esc(r["kind"])}</td>'
+                      f'<td class="when">{fmt(r["when"])}</td><td class="num">{f"{r['line']:02d}" if r["line"] else "–"}</td><td>{esc(r["kind"])}</td>'
                       f'<td>{what}</td><td><span class="b {r["status"]}">{badge[r["status"]]}</span>'
                       f'{f"<div class=note>{esc(r["note"])}</div>" if r["note"] else ""}</td></tr>')
 
