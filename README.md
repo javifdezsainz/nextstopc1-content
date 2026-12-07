@@ -42,6 +42,13 @@ Uses Meta's **Instagram API with Unified login**: no Facebook Page needed, and t
 7. In this repo: **Settings › Secrets and variables › Actions › New repository secret**: `IG_USER_ID` (the ID) and `IG_ACCESS_TOKEN` (the token).
 8. Test: **Actions › Publish due posts › Run workflow** with *dry run* ticked. The log says `Connected to Instagram as @nextstopc1` if the keys work. It posts nothing.
 
+## The clock (cron-job.org)
+GitHub's own schedule is unreliable on free accounts (runs can be hours late), so [cron-job.org](https://cron-job.org) triggers the publisher every 15 minutes:
+- **URL:** `https://api.github.com/repos/javifdezsainz/nextstopc1-content/actions/workflows/publish.yml/dispatches` · **Method:** POST
+- **Headers:** `Authorization: Bearer <fine-grained token with Actions: read and write on this repo>`, `Accept: application/vnd.github+json`, `Content-Type: application/json`
+- **Body:** `{"ref":"main","inputs":{"dry_run":"false"}}` · success = HTTP 204
+- cron-job.org emails you if the call fails. GitHub's schedule (twice an hour) stays as a backup.
+
 ## Things the API can't do (manual, once)
 - **The highlight:** post the 7 images in `highlight/how-it-works/` as Stories, then add them to a highlight called "How it works" with `0-cover.jpg` as its cover.
 - **Interactive stickers** (polls, quiz stickers) can't be added through the API. The recall Stories show the answer in a second frame instead.

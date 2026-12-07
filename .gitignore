@@ -2,3 +2,4 @@
 __pycache__/
 *.pyc
 site/
+state/last_run.json
