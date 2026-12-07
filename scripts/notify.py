@@ -8,6 +8,7 @@ Run by the publish workflow after every run. GitHub Mobile turns them into push 
 
 Environment: GITHUB_TOKEN, GITHUB_REPOSITORY, OWNER (GitHub login to notify), NOTIFY_PUBLISHED.
 """
+import datetime as dt
 import json
 import os
 from pathlib import Path
@@ -48,6 +49,16 @@ def describe(item_id, items):
     return first_line or item_id
 
 
+def lateness(pid, items, published):
+    """Minutes between the planned time and the real publishing time."""
+    try:
+        planned = dt.datetime.fromisoformat(items[pid]["publish_at"])
+        real = dt.datetime.fromisoformat(published[pid]["published_at"])
+        return int((real - planned).total_seconds() // 60)
+    except Exception:
+        return 0
+
+
 def main():
     errors, published, items = load("state/errors.json"), load("state/published.json"), queue_items()
     call("POST", "/labels", name=LABEL, color="B42318", description="A post failed or was skipped")
@@ -69,10 +80,11 @@ def main():
             call("POST", f"/issues/{issue['number']}/comments", body=f"Published now. {link}")
             call("PATCH", f"/issues/{issue['number']}", state="closed")
 
-    if os.environ.get("NOTIFY_PUBLISHED") != "1":
-        return
     announced = load("state/announced.json")
-    new = [pid for pid, it in items.items() if it["type"] == "carousel" and pid in published and pid not in announced]
+    # Any post (Stories too) that went out more than 30 minutes late is announced, so delays never go unnoticed.
+    late = [pid for pid in items if pid in published and pid not in announced and lateness(pid, items, published) > 30]
+    feed = [pid for pid, it in items.items() if it["type"] == "carousel" and pid in published and pid not in announced]
+    new = sorted(set(late) | (set(feed) if os.environ.get("NOTIFY_PUBLISHED") == "1" else set()))
     if not new:
         return
     log = [i for i in call("GET", "/issues?state=open&per_page=100&creator=github-actions%5Bbot%5D") or []
@@ -82,7 +94,9 @@ def main():
         body="Every feed post is announced here, so GitHub Mobile sends a push notification.")["number"]
     for pid in new:
         link = published[pid].get("permalink") or ""
-        call("POST", f"/issues/{number}/comments", body=f"@{OWNER} Published: **{describe(pid, items)}** {link}")
+        mins = lateness(pid, items, published)
+        late_note = f" ⚠️ {mins} minutes late" if mins > 30 else ""
+        call("POST", f"/issues/{number}/comments", body=f"@{OWNER} Published: **{describe(pid, items)}**{late_note} {link}")
         announced[pid] = True
     (ROOT / "state/announced.json").write_text(json.dumps(announced, indent=2) + "\n")
 
