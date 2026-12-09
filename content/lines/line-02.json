@@ -1,0 +1,314 @@
+{
+  "line": 2,
+  "theme": "Disagreeing politely",
+  "week_start": "2026-12-14",
+  "words": [
+    {
+      "word": "have reservations",
+      "pos": "expression",
+      "ipa_uk": "/hæv ˌrezəˈveɪʃnz/",
+      "ipa_us": "/hæv ˌrezərˈveɪʃnz/",
+      "cover_size": 190,
+      "replaces": "I'm not sure about it",
+      "hook": "Not ready to say yes? Swap ~~I'm not sure about it~~ for something that sounds [[calm and professional]].",
+      "sentences": [
+        "I [[have some reservations]] about the new deadline.",
+        "She [[had reservations]] at first, but now she loves the job.",
+        "If you [[have any reservations]], tell me before Friday."
+      ],
+      "meanings": [
+        {"label": "Meaning", "text": "Doubts about whether something is a good idea, even if you don't say no."},
+        {"label": "Pattern", "text": "have reservations **about** something · my only reservation is…"},
+        {"label": "Careful", "text": "A reservation is also a booking. Context tells you: a table, or a doubt."}
+      ],
+      "nuance": {
+        "title": "doubts · reservations · objections",
+        "subtitle": "How strongly are you against it?",
+        "rows": [
+          {"word": "doubts", "desc": "You're not sure it's true or a good idea.", "example": "I have doubts about the plan.", "level": 1},
+          {"word": "reservations", "desc": "Polite, specific doubts. You might still agree.", "example": "I have a few reservations.", "level": 2},
+          {"word": "objections", "desc": "Clear reasons why you're against it.", "example": "Any objections? No? Great.", "level": 3}
+        ],
+        "upgrade": {"b2": "I'm not sure about this idea.", "c1": "I [[have some reservations]] about this idea."}
+      },
+      "collocations": [
+        {"main": "{some} reservations", "rest": "also: a few, serious, real reservations"},
+        {"main": "reservations {about}", "rest": "about the plan, about the cost"},
+        {"main": "{without} reservation", "rest": "I recommend her without reservation."},
+        {"main": "{my only} reservation is…", "rest": "a soft way to raise one point"}
+      ],
+      "your_turn": "Write one sentence: what do you [[have reservations]] about right now?",
+      "recall": {
+        "question": "Which one sounds natural?",
+        "a": "I have some reservations about the plan.",
+        "b": "I have some reservations for the plan.",
+        "answer": "A",
+        "why": "We have reservations **about** something. A reservation **for** is a booking."
+      },
+      "caption": "Stop 7: have reservations 🚇\n\nThis week: disagreeing politely. Today, the calm way to say you're not convinced. Guess the meaning in the comments, then swipe.\n\nWhat's something you have reservations about?"
+    },
+    {
+      "word": "push back",
+      "pos": "phrasal verb",
+      "ipa_uk": "/ˌpʊʃ ˈbæk/",
+      "ipa_us": "/ˌpʊʃ ˈbæk/",
+      "replaces": "disagree, say no to",
+      "hook": "When a request feels unfair, you don't have to ~~just say no~~. Professionals [[push back]].",
+      "sentences": [
+        "If the deadline isn't realistic, [[push back]].",
+        "The team [[pushed back on]] the new office rules.",
+        "She [[pushed back]] politely and got an extra week."
+      ],
+      "meanings": [
+        {"label": "Meaning", "text": "To resist or argue against a plan, request or decision, usually at work."},
+        {"label": "Pattern", "text": "push back **on** something · push back **against** an idea"},
+        {"label": "Second sense", "text": "push something back = postpone it. Let's push the meeting back to three."}
+      ],
+      "nuance": {
+        "title": "question · push back · refuse",
+        "subtitle": "How hard are you resisting?",
+        "rows": [
+          {"word": "question", "desc": "Ask if it's right. Curious, not hostile.", "example": "Can I question that number?", "level": 1},
+          {"word": "push back", "desc": "Resist and argue for a change.", "example": "I pushed back on the deadline.", "level": 2},
+          {"word": "refuse", "desc": "Say a clear no. End of discussion.", "example": "He refused to sign it.", "level": 3}
+        ],
+        "upgrade": {"b2": "I said no to my manager's plan.", "c1": "I [[pushed back on]] my manager's plan."}
+      },
+      "collocations": [
+        {"main": "push back {on} something", "rest": "on a deadline, on a decision"},
+        {"main": "{gently} push back", "rest": "also: politely, firmly push back"},
+        {"main": "{a lot of} pushback", "rest": "the noun: The idea got pushback."},
+        {"main": "push {the meeting} back", "rest": "= postpone it, by a day or a week"}
+      ],
+      "your_turn": "When did you last [[push back]] on something, at work or at home?",
+      "recall": {
+        "question": "Which one means you argued against them?",
+        "a": "I pushed back the new rules.",
+        "b": "I pushed back on the new rules.",
+        "answer": "B",
+        "why": "To resist a plan, you push back **on** it. Without on, it means postpone."
+      },
+      "caption": "Stop 8: push back 🚇\n\nThe phrasal verb for saying no without slamming the door. Read the sentences, guess the meaning in the comments, then swipe.\n\nWhat would you push back on at work?"
+    },
+    {
+      "word": "on the fence",
+      "pos": "expression",
+      "ipa_uk": "/ɒn ðə ˈfens/",
+      "ipa_us": "/ɑːn ðə ˈfens/",
+      "cover_size": 190,
+      "replaces": "I haven't decided",
+      "hook": "Yes? No? Not yet? Instead of ~~I haven't decided~~, there's a picture that says it [[better]].",
+      "sentences": [
+        "I'm still [[on the fence]] about the new job offer.",
+        "Half the team is [[on the fence]], so let's vote next week.",
+        "Are you coming on Saturday, or are you [[on the fence]]?"
+      ],
+      "meanings": [
+        {"label": "Meaning", "text": "Not yet decided between two options or two sides."},
+        {"label": "Pattern", "text": "be on the fence **about** something · get off the fence = decide"},
+        {"label": "Careful", "text": "sit on the fence can sound critical: avoiding a decision you should make."}
+      ],
+      "nuance": {
+        "title": "undecided · on the fence · torn",
+        "subtitle": "How hard is the choice?",
+        "rows": [
+          {"word": "undecided", "desc": "Neutral. You haven't chosen yet.", "example": "I'm undecided about Friday.", "level": 1},
+          {"word": "on the fence", "desc": "Between two sides, waiting to see.", "example": "I'm on the fence about it.", "level": 2},
+          {"word": "torn", "desc": "Both options pull you strongly. It hurts a bit.", "example": "I'm torn between the two.", "level": 3}
+        ],
+        "upgrade": {"b2": "I haven't decided about the trip yet.", "c1": "I'm still [[on the fence]] about the trip."}
+      },
+      "collocations": [
+        {"main": "{still} on the fence", "rest": "the most common way to say it"},
+        {"main": "{sit} on the fence", "rest": "avoid choosing, often a criticism"},
+        {"main": "on the fence {about}", "rest": "about moving, about the offer"},
+        {"main": "{get off} the fence", "rest": "Come on, get off the fence!"}
+      ],
+      "your_turn": "What are you [[on the fence]] about at the moment?",
+      "recall": {
+        "question": "Which one is correct?",
+        "a": "I'm on the fence about buying a car.",
+        "b": "I'm on the fence to buy a car.",
+        "answer": "A",
+        "why": "You're on the fence **about** something, or about doing it."
+      },
+      "caption": "Stop 9: on the fence 🚇\n\nFor when you really can't decide. Guess the meaning in the comments before you swipe.\n\nWhat are you on the fence about right now?"
+    },
+    {
+      "word": "compelling",
+      "pos": "adjective",
+      "ipa_uk": "/kəmˈpelɪŋ/",
+      "ipa_us": "/kəmˈpelɪŋ/",
+      "replaces": "very convincing",
+      "hook": "Some arguments are ~~very convincing~~. The best ones are [[hard to say no to]]. There's a word for that.",
+      "sentences": [
+        "She made a [[compelling]] case for working from home.",
+        "Honestly, I don't find that argument very [[compelling]].",
+        "The series was so [[compelling]] that I watched it in two days."
+      ],
+      "meanings": [
+        {"label": "Meaning", "text": "So convincing or interesting that you have to pay attention or agree."},
+        {"label": "Two uses", "text": "Arguments: a compelling case. Stories and shows: so good you can't stop."},
+        {"label": "Disagree softly", "text": "I don't find it very compelling. Polite, but clearly not convinced."}
+      ],
+      "nuance": {
+        "title": "convincing · persuasive · compelling",
+        "subtitle": "How hard is it to disagree?",
+        "rows": [
+          {"word": "convincing", "desc": "Makes you believe it's true.", "example": "A convincing answer.", "level": 1},
+          {"word": "persuasive", "desc": "Good at changing what people think or do.", "example": "She's very persuasive.", "level": 2},
+          {"word": "compelling", "desc": "So strong you almost have to agree.", "example": "A compelling reason to stay.", "level": 3}
+        ],
+        "upgrade": {"b2": "His argument was very convincing.", "c1": "He made a really [[compelling]] argument."}
+      },
+      "collocations": [
+        {"main": "a compelling {case}", "rest": "make a compelling case for something"},
+        {"main": "a compelling {reason}", "rest": "also: argument, evidence"},
+        {"main": "{find} something compelling", "rest": "I don't find it very compelling."},
+        {"main": "compelling {viewing}", "rest": "a series you can't stop watching"}
+      ],
+      "your_turn": "Give a [[compelling]] reason to visit your city. One sentence.",
+      "recall": {
+        "question": "Which one sounds natural?",
+        "a": "She made a compelling case for the change.",
+        "b": "She did a compelling case for the change.",
+        "answer": "A",
+        "why": "We **make** a case, never do a case."
+      },
+      "caption": "Stop 10: compelling 🚇\n\nFor arguments you can't easily ignore. Guess the meaning in the comments, then swipe.\n\nWhat's your most compelling reason to learn English?"
+    },
+    {
+      "word": "rule out",
+      "pos": "phrasal verb",
+      "ipa_uk": "/ˌruːl ˈaʊt/",
+      "ipa_us": "/ˌruːl ˈaʊt/",
+      "replaces": "say it's not possible",
+      "hook": "Some options are clearly off the table. Instead of ~~saying they're not possible~~, use [[two short words]].",
+      "sentences": [
+        "I wouldn't [[rule it out]], but it's unlikely.",
+        "We've [[ruled out]] Paris. It's too expensive in June.",
+        "The doctor [[ruled out]] anything serious, thankfully."
+      ],
+      "meanings": [
+        {"label": "Meaning", "text": "To decide that something is not possible or suitable, so you stop considering it."},
+        {"label": "Pattern", "text": "rule out something · rule **it** out (a pronoun goes in the middle)"},
+        {"label": "Soft use", "text": "I wouldn't rule it out: a polite way to keep an option open."}
+      ],
+      "nuance": {
+        "title": "rule out · reject · exclude",
+        "subtitle": "Three ways of saying no to something.",
+        "rows": [
+          {"word": "rule out", "desc": "Decide it's not possible, after thinking it through.", "example": "We've ruled out Friday.", "level": 0},
+          {"word": "reject", "desc": "Say no to an offer, idea or proposal.", "example": "They rejected our offer.", "level": 0},
+          {"word": "exclude", "desc": "Leave someone or something out. More formal.", "example": "Nobody was excluded.", "level": 0}
+        ],
+        "upgrade": {"b2": "We said moving the date isn't possible.", "c1": "We've [[ruled out]] moving the date."}
+      },
+      "collocations": [
+        {"main": "{completely} rule out", "rest": "also: can't rule out, won't rule out"},
+        {"main": "{I wouldn't} rule it out", "rest": "maybe: the door is still open"},
+        {"main": "rule out {an option}", "rest": "also: a date, a candidate"},
+        {"main": "rule out {the possibility}", "rest": "rule out the possibility of delays"}
+      ],
+      "your_turn": "What have you already [[ruled out]] for your next holiday?",
+      "recall": {
+        "question": "Which one is correct?",
+        "a": "We've ruled out it.",
+        "b": "We've ruled it out.",
+        "answer": "B",
+        "why": "With a pronoun, it goes in the middle: rule **it** out."
+      },
+      "caption": "Stop 11: rule out 🚇\n\nFor options that are off the table. Guess the meaning in the comments, then swipe.\n\nWhat would you never rule out?"
+    },
+    {
+      "word": "I take your point",
+      "pos": "expression",
+      "ipa_uk": "/aɪ ˌteɪk jɔː ˈpɔɪnt/",
+      "ipa_us": "/aɪ ˌteɪk jʊr ˈpɔɪnt/",
+      "cover_size": 190,
+      "replaces": "I understand, but...",
+      "hook": "Before you disagree, show you listened. Instead of ~~I understand, but…~~, open with [[this]].",
+      "sentences": [
+        "[[I take your point]], but the budget is still a problem.",
+        "[[Point taken]]. I'll send it earlier next time.",
+        "[[I take your point about]] the price, but quality matters too."
+      ],
+      "meanings": [
+        {"label": "Meaning", "text": "I understand and accept what you're saying, even if I don't fully agree."},
+        {"label": "Pattern", "text": "I take your point **about** X, but… · Point taken. (short, informal)"},
+        {"label": "Where to use it", "text": "Meetings and emails, especially in British English. Usually followed by but."}
+      ],
+      "nuance": {
+        "title": "I see · I take your point · fair enough",
+        "subtitle": "How much are you agreeing?",
+        "rows": [
+          {"word": "I see", "desc": "You understand. No opinion yet.", "example": "I see. And then what?", "level": 1},
+          {"word": "I take your point", "desc": "It's valid, but you may still disagree.", "example": "I take your point, but…", "level": 2},
+          {"word": "fair enough", "desc": "You accept it and stop arguing.", "example": "Fair enough, let's do that.", "level": 3}
+        ],
+        "upgrade": {"b2": "I understand, but I don't agree.", "c1": "[[I take your point]], but I see it differently."}
+      },
+      "collocations": [
+        {"main": "I take your point, {but}…", "rest": "the classic polite disagreement"},
+        {"main": "{point} taken", "rest": "short: I heard you, I'll change"},
+        {"main": "I take your point {about}", "rest": "about the cost, about the timing"},
+        {"main": "{I do} take your point", "rest": "stronger: you really mean it"}
+      ],
+      "your_turn": "A friend says English is easy. Reply with [[I take your point]], but…",
+      "recall": {
+        "question": "Which one sounds natural?",
+        "a": "I take your point, but it's too late.",
+        "b": "I take your opinion, but it's too late.",
+        "answer": "A",
+        "why": "The phrase is fixed: you take someone's **point**, not their opinion."
+      },
+      "caption": "Stop 12: I take your point 🚇\n\nThe polite first step before a but. Guess when you'd use it in the comments, then swipe.\n\nTomorrow is Sunday review: one short story with all six words."
+    }
+  ],
+  "story": {
+    "title": "Fridays",
+    "text": "At Monday's meeting, Sam suggested a four-day week. I [[had reservations]]: who would answer the phones on Fridays? Lou [[pushed back]] hard, and half the room was [[on the fence]]. Then Sam showed the numbers, and they were [[compelling]]: fewer sick days, happier clients. \"[[I take your point]] about the phones,\" she told me, \"so let's take turns.\" After that, nobody could find a reason to [[rule it out]]. We start in March. I've already planned my first long weekend."
+  },
+  "quiz": {
+    "lines": [1],
+    "questions": [
+      {
+        "prompt": "Sorry for the late reply. I've been ______ with work all week.",
+        "options": ["hectic", "swamped", "daunting"],
+        "answer": "B",
+        "why": "A person is swamped with something."
+      },
+      {
+        "prompt": "Which sentence sounds natural?",
+        "options": ["It's been a hectic week.", "I'm very hectic today.", "My boss is hectic with emails."],
+        "option_size": 38,
+        "answer": "A",
+        "why": "Hectic describes a time or a place, not a person."
+      },
+      {
+        "prompt": "I need a whole weekend to catch up ______ sleep.",
+        "options": ["with", "for", "on"],
+        "answer": "C",
+        "why": "You catch up on things you're behind on."
+      },
+      {
+        "prompt": "Which word says you feel nervous before you even start?",
+        "options": ["challenging", "difficult", "daunting"],
+        "answer": "C",
+        "why": "Daunting: hard enough to make you nervous."
+      },
+      {
+        "prompt": "She's ______ two jobs and a baby. I don't know how she does it.",
+        "options": ["juggling", "catching up", "swamping"],
+        "answer": "A",
+        "why": "You juggle several responsibilities at once."
+      },
+      {
+        "prompt": "We've been at this for three hours. Shall we take a ______?",
+        "options": ["breathing", "breather", "breathe"],
+        "answer": "B",
+        "why": "Take a breather: a short pause to rest."
+      }
+    ]
+  }
+}
