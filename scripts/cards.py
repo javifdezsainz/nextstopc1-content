@@ -140,7 +140,7 @@ def word_cards(w, line_no, stop):
     cover = f"""
     <div class="stack" style="gap:28px">
       <div class="kicker">{html.escape(pos_label)}</div>
-      <h1 class="d fit" style="font-size:{w.get('cover_size', 260)}px;line-height:0.95;letter-spacing:-0.02em;white-space:nowrap;overflow:hidden">{html.escape(w['word'])}</h1>
+      <h1 class="d fit" style="font-size:{w.get('cover_size', 260)}px;line-height:1.12;padding-bottom:0.06em;letter-spacing:-0.02em;white-space:nowrap;overflow:hidden">{html.escape(w['word'])}</h1>
       <div style="display:flex;gap:40px;font:500 40px 'Body';color:{MUTE}">{ipa}</div>
     </div>
     <div class="panel" style="font:500 46px/1.3 'Body'">{md(w['hook'])}</div>"""
@@ -331,7 +331,7 @@ def recall_frames(w, stop):
     q = f"""
     <div class="stack" style="gap:28px">
       <div class="kicker" style="font-size:30px">Yesterday&#39;s stop</div>
-      <h1 class="d fit" style="font-size:220px;line-height:0.9;letter-spacing:-0.02em;white-space:nowrap;overflow:hidden">{html.escape(w['word'])}</h1>
+      <h1 class="d fit" style="font-size:220px;line-height:1.12;padding-bottom:0.06em;letter-spacing:-0.02em;white-space:nowrap;overflow:hidden">{html.escape(w['word'])}</h1>
       <div style="font:500 50px/1.35 'Body'">{md(r['question'])}</div>
     </div>
     <div class="stack" style="gap:20px">{opts}</div>
