@@ -1,0 +1,573 @@
+{
+  "line": 3,
+  "theme": "Giving feedback",
+  "week_start": "2026-12-21",
+  "words": [
+    {
+      "word": "constructive",
+      "pos": "adjective",
+      "ipa_uk": "/kənˈstrʌktɪv/",
+      "ipa_us": "/kənˈstrʌktɪv/",
+      "replaces": "useful (criticism)",
+      "hook": "Feedback doesn't have to hurt. Instead of ~~useful criticism~~, ask for the kind that [[helps you improve]].",
+      "sentences": [
+        "Thanks, that's really [[constructive]] feedback. I'll use it.",
+        "Let's keep this [[constructive]] and focus on solutions.",
+        "Her comments were tough but always [[constructive]]."
+      ],
+      "meanings": [
+        {
+          "label": "Meaning",
+          "text": "Useful and meant to help, not just to criticise."
+        },
+        {
+          "label": "Pattern",
+          "text": "constructive **feedback** · constructive **criticism** · a constructive meeting"
+        },
+        {
+          "label": "Opposite",
+          "text": "unhelpful or destructive: criticism that only makes people feel bad."
+        }
+      ],
+      "nuance": {
+        "title": "unhelpful · fair · constructive",
+        "subtitle": "How useful is the criticism?",
+        "rows": [
+          {
+            "word": "unhelpful",
+            "desc": "Points out problems, offers no way forward.",
+            "example": "Just unhelpful comments.",
+            "level": 1
+          },
+          {
+            "word": "fair",
+            "desc": "Reasonable and true, even if it stings.",
+            "example": "That's a fair criticism.",
+            "level": 2
+          },
+          {
+            "word": "constructive",
+            "desc": "Honest, and helps you do better next time.",
+            "example": "Really constructive feedback.",
+            "level": 3
+          }
+        ],
+        "upgrade": {
+          "b2": "Her feedback was very useful.",
+          "c1": "Her feedback was really [[constructive]]."
+        }
+      },
+      "collocations": [
+        {
+          "main": "constructive {feedback}",
+          "rest": "the most common partner"
+        },
+        {
+          "main": "constructive {criticism}",
+          "rest": "criticism that helps you improve"
+        },
+        {
+          "main": "{keep it} constructive",
+          "rest": "Let's keep it constructive, please."
+        },
+        {
+          "main": "a constructive {conversation}",
+          "rest": "also: meeting, discussion"
+        }
+      ],
+      "your_turn": "What's the most [[constructive]] feedback you've ever had?",
+      "recall": {
+        "question": "Which one sounds natural?",
+        "a": "She gave me some constructive feedback.",
+        "b": "She gave me some constructive feedbacks.",
+        "answer": "A",
+        "why": "Feedback is uncountable: **some feedback**, never feedbacks."
+      },
+      "caption": "Stop 13: constructive 🚇\n\nThis week: giving feedback. Today, the kind of criticism people actually thank you for. Guess the meaning in the comments, then swipe.\n\nWho gives you the most constructive feedback?"
+    },
+    {
+      "word": "spot on",
+      "pos": "adjective",
+      "ipa_uk": "/ˌspɒt ˈɒn/",
+      "ipa_us": "/ˌspɑːt ˈɑːn/",
+      "replaces": "exactly right",
+      "hook": "Someone nailed it? Skip ~~exactly right~~ and use [[two short words]] that sound very British.",
+      "sentences": [
+        "Your summary was [[spot on]]. I wouldn't change a thing.",
+        "The weather forecast was [[spot on]] for once.",
+        "You're [[spot on]]: we need more time for testing."
+      ],
+      "meanings": [
+        {
+          "label": "Meaning",
+          "text": "Exactly right or completely accurate."
+        },
+        {
+          "label": "Pattern",
+          "text": "be spot on · spot on **about** something · Spot on! (as a reply)"
+        },
+        {
+          "label": "Where to use it",
+          "text": "Informal and very common in British English. Great for praising someone's work."
+        }
+      ],
+      "nuance": {
+        "title": "close · right · spot on",
+        "subtitle": "How accurate is it?",
+        "rows": [
+          {
+            "word": "close",
+            "desc": "Nearly right, but not quite.",
+            "example": "Close, but it's Tuesday.",
+            "level": 1
+          },
+          {
+            "word": "right",
+            "desc": "Correct. Nothing more to say.",
+            "example": "Yes, that's right.",
+            "level": 2
+          },
+          {
+            "word": "spot on",
+            "desc": "Exactly right, with nothing to fix.",
+            "example": "Your guess was spot on.",
+            "level": 3
+          }
+        ],
+        "upgrade": {
+          "b2": "Your analysis was exactly right.",
+          "c1": "Your analysis was [[spot on]]."
+        }
+      },
+      "collocations": [
+        {
+          "main": "{absolutely} spot on",
+          "rest": "also: pretty spot on, just spot on"
+        },
+        {
+          "main": "spot on {about}",
+          "rest": "You were spot on about the cost."
+        },
+        {
+          "main": "{get it} spot on",
+          "rest": "You got the tone spot on."
+        },
+        {
+          "main": "{Spot on!}",
+          "rest": "a quick reply: exactly!"
+        }
+      ],
+      "your_turn": "Who was [[spot on]] about something in your life? Tell us.",
+      "recall": {
+        "question": "Which one means exactly right?",
+        "a": "That's on the spot.",
+        "b": "That's spot on.",
+        "answer": "B",
+        "why": "**Spot on** = exactly right. On the spot means immediately, right there."
+      },
+      "caption": "Stop 14: spot on 🚇\n\nThe very British way to tell someone they got it exactly right. Guess the meaning in the comments, then swipe.\n\nWhat's something you were spot on about?"
+    },
+    {
+      "word": "nitpick",
+      "pos": "verb",
+      "ipa_uk": "/ˈnɪtpɪk/",
+      "ipa_us": "/ˈnɪtpɪk/",
+      "replaces": "criticise very small things",
+      "hook": "Some people can't stop pointing out ~~tiny mistakes~~. There's a word for that, and it's [[not a compliment]].",
+      "sentences": [
+        "Sorry to [[nitpick]], but there's a typo on slide three.",
+        "He [[nitpicks]] every email I send. It's exhausting.",
+        "Let's not [[nitpick]]. The report is basically fine."
+      ],
+      "meanings": [
+        {
+          "label": "Meaning",
+          "text": "To criticise very small, unimportant details."
+        },
+        {
+          "label": "Pattern",
+          "text": "nitpick **about** something · Sorry to nitpick, but… · nitpicking (noun)"
+        },
+        {
+          "label": "Careful",
+          "text": "It's usually negative. Sorry to nitpick makes your own small point sound polite."
+        }
+      ],
+      "nuance": {
+        "title": "point out · nitpick · pick holes in",
+        "subtitle": "How critical are you being?",
+        "rows": [
+          {
+            "word": "point out",
+            "desc": "Mention a problem. Neutral.",
+            "example": "She pointed out a mistake.",
+            "level": 1
+          },
+          {
+            "word": "nitpick",
+            "desc": "Criticise tiny details that don't really matter.",
+            "example": "Stop nitpicking!",
+            "level": 2
+          },
+          {
+            "word": "pick holes in",
+            "desc": "Find every weakness in an idea or plan.",
+            "example": "They picked holes in it.",
+            "level": 3
+          }
+        ],
+        "upgrade": {
+          "b2": "He criticises every small detail.",
+          "c1": "He's always [[nitpicking]]."
+        }
+      },
+      "collocations": [
+        {
+          "main": "{sorry to} nitpick, but…",
+          "rest": "a polite way to mention a small thing"
+        },
+        {
+          "main": "{stop} nitpicking",
+          "rest": "when someone goes too far"
+        },
+        {
+          "main": "{a bit of a} nitpick",
+          "rest": "the noun: a small, picky comment"
+        },
+        {
+          "main": "nitpick {about}",
+          "rest": "about the font, about the wording"
+        }
+      ],
+      "your_turn": "What do you [[nitpick]] about? Be honest. One sentence.",
+      "recall": {
+        "question": "Which one is correct?",
+        "a": "Sorry to nitpick, but the date's wrong.",
+        "b": "Sorry for nitpick, but the date's wrong.",
+        "answer": "A",
+        "why": "The fixed phrase is sorry **to** nitpick, with the verb."
+      },
+      "caption": "Stop 15: nitpick 🚇\n\nFor criticism of the tiniest details. Guess the meaning in the comments, then swipe.\n\nWhat do people nitpick about where you work?"
+    },
+    {
+      "word": "fine-tune",
+      "pos": "verb",
+      "ipa_uk": "/ˌfaɪn ˈtjuːn/",
+      "ipa_us": "/ˌfaɪn ˈtuːn/",
+      "replaces": "improve a little",
+      "hook": "Your work is nearly there. Don't just ~~improve it a little~~: there's a [[more precise verb]].",
+      "sentences": [
+        "The idea is great. We just need to [[fine-tune]] the details.",
+        "I spent the morning [[fine-tuning]] my presentation.",
+        "Can we [[fine-tune]] the plan before we send it?"
+      ],
+      "meanings": [
+        {
+          "label": "Meaning",
+          "text": "To make small changes to something so it works as well as possible."
+        },
+        {
+          "label": "Pattern",
+          "text": "fine-tune something · fine-tune **the details** · some fine-tuning (noun)"
+        },
+        {
+          "label": "In feedback",
+          "text": "It just needs some fine-tuning: a kind way to say it's almost ready."
+        }
+      ],
+      "nuance": {
+        "title": "tweak · fine-tune · overhaul",
+        "subtitle": "How big is the change?",
+        "rows": [
+          {
+            "word": "tweak",
+            "desc": "A tiny change, often to just one thing.",
+            "example": "I tweaked the title.",
+            "level": 1
+          },
+          {
+            "word": "fine-tune",
+            "desc": "Several small changes to make it just right.",
+            "example": "Let's fine-tune the plan.",
+            "level": 2
+          },
+          {
+            "word": "overhaul",
+            "desc": "Change it completely. Almost start again.",
+            "example": "The site needs an overhaul.",
+            "level": 3
+          }
+        ],
+        "upgrade": {
+          "b2": "We need to improve the plan a little.",
+          "c1": "We need to [[fine-tune]] the plan."
+        }
+      },
+      "collocations": [
+        {
+          "main": "fine-tune {the details}",
+          "rest": "also: the plan, the wording"
+        },
+        {
+          "main": "{needs some} fine-tuning",
+          "rest": "almost ready, but not quite"
+        },
+        {
+          "main": "{a bit of} fine-tuning",
+          "rest": "A bit of fine-tuning and it's done."
+        },
+        {
+          "main": "{carefully} fine-tune",
+          "rest": "also: constantly fine-tune"
+        }
+      ],
+      "your_turn": "What would you like to [[fine-tune]] in your daily routine?",
+      "recall": {
+        "question": "Which one sounds natural?",
+        "a": "It just needs some fine-tune.",
+        "b": "It just needs some fine-tuning.",
+        "answer": "B",
+        "why": "After **some**, use the noun: fine-tuning."
+      },
+      "caption": "Stop 16: fine-tune 🚇\n\nFor work that's nearly there. Guess the meaning in the comments, then swipe.\n\nWhat are you fine-tuning at the moment?"
+    },
+    {
+      "word": "flag",
+      "pos": "verb",
+      "ipa_uk": "/flæɡ/",
+      "ipa_us": "/flæɡ/",
+      "replaces": "tell someone about a problem",
+      "hook": "Spotted a problem? Instead of ~~telling someone about it~~, use a [[four-letter verb]] you'll hear in every office.",
+      "sentences": [
+        "Thanks for [[flagging]] that. I'll fix it today.",
+        "I just want to [[flag]] a small issue with the budget.",
+        "If anything looks wrong, [[flag it up]] straight away."
+      ],
+      "meanings": [
+        {
+          "label": "Meaning",
+          "text": "To point out a problem or something important so that people notice it."
+        },
+        {
+          "label": "Pattern",
+          "text": "flag something (**up**) · flag something **to** someone · flag **it** up"
+        },
+        {
+          "label": "Where to use it",
+          "text": "Emails, meetings and work chats. Thanks for flagging is a very common reply."
+        }
+      ],
+      "nuance": {
+        "title": "mention · flag · raise",
+        "subtitle": "How much attention does it get?",
+        "rows": [
+          {
+            "word": "mention",
+            "desc": "Say it in passing. Low priority.",
+            "example": "She mentioned a small bug.",
+            "level": 1
+          },
+          {
+            "word": "flag",
+            "desc": "Point it out so someone checks it.",
+            "example": "I've flagged it to IT.",
+            "level": 2
+          },
+          {
+            "word": "raise",
+            "desc": "Bring it up for a proper discussion.",
+            "example": "I'll raise it at the meeting.",
+            "level": 3
+          }
+        ],
+        "upgrade": {
+          "b2": "I want to tell you about a problem.",
+          "c1": "I just want to [[flag]] a problem."
+        }
+      },
+      "collocations": [
+        {
+          "main": "{thanks for} flagging",
+          "rest": "the classic reply in work chats"
+        },
+        {
+          "main": "flag {an issue}",
+          "rest": "also: a problem, a risk, a concern"
+        },
+        {
+          "main": "flag it {up}",
+          "rest": "more British, same meaning"
+        },
+        {
+          "main": "flag something {to} someone",
+          "rest": "I'll flag it to the manager."
+        }
+      ],
+      "your_turn": "Write a message to a colleague: [[flag]] a small problem politely.",
+      "recall": {
+        "question": "Which one sounds natural?",
+        "a": "I've flagged my manager about it.",
+        "b": "I've flagged it to my manager.",
+        "answer": "B",
+        "why": "You flag a problem **to** someone. You don't flag the person."
+      },
+      "caption": "Stop 17: flag 🚇\n\nThe office verb for pointing out a problem. Guess the meaning in the comments, then swipe.\n\nWhat's one thing you'd flag at work this week?"
+    },
+    {
+      "word": "a heads-up",
+      "pos": "noun",
+      "ipa_uk": "/ə ˈhedz ʌp/",
+      "ipa_us": "/ə ˈhedz ʌp/",
+      "replaces": "a warning in advance",
+      "hook": "Want to warn someone before something happens? Skip ~~a warning in advance~~ and give them [[this]].",
+      "sentences": [
+        "Just a [[heads-up]]: the meeting has moved to three.",
+        "Thanks for the [[heads-up]]. I'll leave a bit earlier.",
+        "Can you give me a [[heads-up]] before the client calls?"
+      ],
+      "meanings": [
+        {
+          "label": "Meaning",
+          "text": "A short, friendly warning so someone can get ready for something."
+        },
+        {
+          "label": "Pattern",
+          "text": "give someone a heads-up **about** something · Just a heads-up: …"
+        },
+        {
+          "label": "Where to use it",
+          "text": "Chats, emails to colleagues, messages to friends. Too casual for formal letters."
+        }
+      ],
+      "nuance": {
+        "title": "a reminder · a heads-up · a warning",
+        "subtitle": "How serious is the news?",
+        "rows": [
+          {
+            "word": "a reminder",
+            "desc": "Helps you remember something you knew.",
+            "example": "A quick reminder: it's at six.",
+            "level": 1
+          },
+          {
+            "word": "a heads-up",
+            "desc": "News early, so you can prepare.",
+            "example": "Thanks for the heads-up!",
+            "level": 2
+          },
+          {
+            "word": "a warning",
+            "desc": "Tells you about danger or a problem.",
+            "example": "That's your last warning.",
+            "level": 3
+          }
+        ],
+        "upgrade": {
+          "b2": "I want to warn you before it happens.",
+          "c1": "Just giving you a [[heads-up]]."
+        }
+      },
+      "collocations": [
+        {
+          "main": "{just a} heads-up",
+          "rest": "a classic way to start a message"
+        },
+        {
+          "main": "{thanks for the} heads-up",
+          "rest": "the classic reply"
+        },
+        {
+          "main": "{give} someone a heads-up",
+          "rest": "also: get a heads-up"
+        },
+        {
+          "main": "a heads-up {about}",
+          "rest": "about the traffic, about the change"
+        }
+      ],
+      "your_turn": "Give a friend a [[heads-up]] about something happening next week.",
+      "recall": {
+        "question": "Which one is correct?",
+        "a": "Thanks for the heads-up!",
+        "b": "Thanks for the head-up!",
+        "answer": "A",
+        "why": "It's always **heads**, plural: a heads-up."
+      },
+      "caption": "Stop 18: a heads-up 🚇\n\nThe friendly way to warn someone early. Guess the meaning in the comments, then swipe.\n\nTomorrow is Sunday review: one short story with all six words."
+    }
+  ],
+  "story": {
+    "title": "Too blue",
+    "text": "On Friday I showed my boss the new website. \"The design is [[spot on]],\" she said. \"Just a [[heads-up]]: the client will [[nitpick]] the colours.\" Then she [[flagged]] two broken links and gave me some really [[constructive]] notes about the homepage. I spent the afternoon [[fine-tuning]] everything. At five, the client called. He loved it, apart from one tiny thing: the blue was \"a bit too blue\". My boss just smiled. I changed it, then changed it back. He said it was perfect."
+  },
+  "quiz": {
+    "lines": [
+      2
+    ],
+    "questions": [
+      {
+        "prompt": "I have a few reservations ______ the new schedule.",
+        "options": [
+          "for",
+          "about",
+          "with"
+        ],
+        "answer": "B",
+        "why": "We have reservations about something."
+      },
+      {
+        "prompt": "Which sentence means you argued against the plan?",
+        "options": [
+          "I pushed back on the plan.",
+          "I pushed the plan back.",
+          "I pushed back the plan."
+        ],
+        "option_size": 38,
+        "answer": "A",
+        "why": "Push back on = resist. Without on, it means postpone."
+      },
+      {
+        "prompt": "I can't decide about the new job. I'm still ______.",
+        "options": [
+          "on the wall",
+          "in the fence",
+          "on the fence"
+        ],
+        "answer": "C",
+        "why": "On the fence = not yet decided."
+      },
+      {
+        "prompt": "Which word is the strongest?",
+        "hint": "How hard is it to disagree?",
+        "options": [
+          "convincing",
+          "persuasive",
+          "compelling"
+        ],
+        "answer": "C",
+        "why": "Compelling: so strong you almost have to agree."
+      },
+      {
+        "prompt": "Friday is too busy, so we've ruled ______.",
+        "options": [
+          "it out",
+          "out it",
+          "it off"
+        ],
+        "answer": "A",
+        "why": "A pronoun goes in the middle: rule it out."
+      },
+      {
+        "prompt": "______, but the budget is still a problem.",
+        "options": [
+          "I take your opinion",
+          "I take your point",
+          "I make your point"
+        ],
+        "option_size": 38,
+        "answer": "B",
+        "why": "The fixed phrase is I take your point."
+      }
+    ]
+  }
+}
