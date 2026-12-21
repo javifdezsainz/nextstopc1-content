@@ -8,7 +8,7 @@ B2 learners can get by. C1 means saying things with **more precision and nuance*
 ## The week
 | Day | Feed (08:00 Madrid) | Stories (13:00) |
 |---|---|---|
-| Mon–Sat | Word carousel, 6 cards | Recall of yesterday's word (Tue–Sun) |
+| Mon–Sat | Word carousel, 6 cards | Mon: "Line NN departs" (theme + the 6 B2 phrases, words not revealed). Tue–Sun: recall of yesterday's word |
 | Sunday 09:00 | Story carousel using this line's 6 words | |
 | Sunday 19:00 | Weekly quiz on **last week's** line (6 questions) | |
 | Sunday of lines 5, 9, 13… 19:00 | **Super quiz** on the previous 4 lines (12 questions) instead of the weekly quiz | |
@@ -46,7 +46,7 @@ Each weekly run:
 ## Fields for each word (see content/lines/line-01.json)
 Markup: `[[target]]` yellow highlight · `~~plain B2 word~~` struck through · `{key part}` blue · `**bold**`.
 
-- `word`, `pos`, `ipa_uk`, `ipa_us`, `replaces`, optional `cover_size` (px, default 260; use ~190 for 3-word items).
+- `word`, `pos`, `ipa_uk`, `ipa_us`, `replaces` (short, under 30 characters: it also appears on the Monday "departs" Story), optional `cover_size` (px, default 260; use ~190 for 3-word items).
 - `hook`: one sentence, about 15–20 words. Strike through the B2 default and point to the new word without defining it.
 - `sentences`: 3 sentences, each 6–14 words, natural and from daily life or work. Highlight the target. At least two different contexts. They must let a reader **guess** the meaning.
 - `meanings`: 3 panels, each label 1–3 words, text under 20 words. Usually: Meaning · Pattern (grammar it takes) · Where to use it, Opposite or a second sense.

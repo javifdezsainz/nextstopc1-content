@@ -21,7 +21,7 @@ ROOT = cards.ROOT
 TZ = ZoneInfo("Europe/Madrid")
 HASHTAGS = "#englishvocabulary #C1english #advancedenglish #learnenglish #englishwords"
 
-TIMES = {"word": "08:00", "recall": "13:00", "story": "09:00", "quiz": "19:00"}
+TIMES = {"word": "08:00", "recall": "13:00", "story": "09:00", "quiz": "19:00", "departs": "13:00"}
 
 
 def at(day, hhmm):
@@ -37,6 +37,11 @@ def build(line):
     if start.weekday() != 0:
         raise SystemExit(f"week_start {start} is not a Monday")
     renders, queue = [], []
+
+    d = f"{base}/0-departs"
+    renders.append((d, "story", cards.departure_frame(line), (1080, 1920)))
+    queue.append({"id": f"l{n:02d}-departs", "type": "story", "publish_at": at(start, TIMES["departs"]),
+                  "images": [f"{d}/story.jpg"]})
 
     for i, w in enumerate(line["words"]):
         slug = f"{i + 1}-{w['word'].replace(' ', '-').lower()}"
