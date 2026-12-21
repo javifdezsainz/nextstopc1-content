@@ -9,7 +9,7 @@ Everything behind [@nextstopc1](https://www.instagram.com/nextstopc1/): one usef
 
 | Day | Feed | Stories |
 |---|---|---|
-| Mon–Sat 08:00 | Word carousel (6 cards) | 13:00 recall of yesterday's word |
+| Mon–Sat 08:00 | Word carousel (6 cards) | Mon 13:00 "Line NN departs" · Tue–Sat 13:00 recall of yesterday's word |
 | Sun 09:00 | Story with the week's 6 words | 13:00 recall of Saturday's word |
 | Sun 19:00 | Weekly quiz on last week's line, or the super quiz every 4th week | |
 

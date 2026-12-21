@@ -35,6 +35,8 @@ def label(item, lines):
         if m.group(2) == "word":
             return "Word", w
         return "Recall Story", f"{w} ({'question' if m.group(4) == 'q' else 'answer'})"
+    if item["id"].endswith("-departs"):
+        return "Monday Story", "Line departs: " + lines.get(n, {}).get("theme", "")
     if item["id"].endswith("-story"):
         return "Sunday story", lines.get(n, {}).get("theme", "")
     if item["id"].endswith("-quiz"):

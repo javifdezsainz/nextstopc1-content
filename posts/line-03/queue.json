@@ -1,5 +1,13 @@
 [
   {
+    "id": "l03-departs",
+    "type": "story",
+    "publish_at": "2026-12-21T13:00:00+01:00",
+    "images": [
+      "posts/line-03/0-departs/story.jpg"
+    ]
+  },
+  {
     "id": "l03-word1",
     "type": "carousel",
     "publish_at": "2026-12-21T08:00:00+01:00",

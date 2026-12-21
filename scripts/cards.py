@@ -346,3 +346,25 @@ def recall_frames(w, stop):
     </div>
     <div class="panel ink-bg d" style="font-size:44px;text-align:center">Missed it? The post is on our profile.</div>"""
     return [("q", card(q, top, "", "card frame")), ("a", card(a, top, "", "card frame"))]
+
+
+# ---------------------------------------------------------------- Monday "Line NN departs" Story (9:16)
+
+def departure_frame(line):
+    """Teaser for the new line: theme + the 6 days, each with the B2 phrase it will upgrade (word not revealed)."""
+    top = line_bar(0)
+    days = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat"]
+    rows = "".join(
+        f'<div style="display:flex;gap:24px;align-items:baseline;border-top:2px solid {RULE};padding-top:18px">'
+        f'<span class="d" style="font-size:34px;color:{BLUE};width:84px;flex-shrink:0">{d}</span>'
+        f'<span style="font:500 36px/1.3 \'Body\'">instead of <s>{html.escape(w.get("replaces", ""))}</s></span></div>'
+        for d, w in zip(days, line["words"]))
+    body = f"""
+    <div class="stack" style="gap:24px">
+      <div class="kicker" style="font-size:30px">Monday · new line</div>
+      <h1 class="d" style="font-size:150px;line-height:1;letter-spacing:-3px">Line {line['line']:02d}<br>departs.</h1>
+      <div style="font:500 46px/1.35 'Body'">This week: <mark>{html.escape(line['theme'])}</mark></div>
+    </div>
+    <div class="stack" style="gap:18px">{rows}</div>
+    <div class="panel blue-bg d" style="font-size:40px;text-align:center">Six upgrades. One a day at 08:00.</div>"""
+    return card(body, top, "", "card frame")
