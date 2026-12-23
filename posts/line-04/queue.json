@@ -1,0 +1,216 @@
+[
+  {
+    "id": "l04-departs",
+    "type": "story",
+    "publish_at": "2026-12-28T13:00:00+01:00",
+    "images": [
+      "posts/line-04/0-departs/story.jpg"
+    ]
+  },
+  {
+    "id": "l04-word1",
+    "type": "carousel",
+    "publish_at": "2026-12-28T08:00:00+01:00",
+    "images": [
+      "posts/line-04/1-pencil-in/01-cover.jpg",
+      "posts/line-04/1-pencil-in/02-context.jpg",
+      "posts/line-04/1-pencil-in/03-meaning.jpg",
+      "posts/line-04/1-pencil-in/04-nuance.jpg",
+      "posts/line-04/1-pencil-in/05-collocations.jpg",
+      "posts/line-04/1-pencil-in/06-your-turn.jpg"
+    ],
+    "caption": "Stop 19: pencil in 🚇\n\nNew line, new year on the way: this week is all about making plans. Today, plans that aren't quite fixed yet. Guess the meaning in the comments, then swipe.\n\nWhat have you pencilled in for January?\n\n#englishvocabulary #C1english #advancedenglish #learnenglish #englishwords"
+  },
+  {
+    "id": "l04-recall1-q",
+    "type": "story",
+    "publish_at": "2026-12-29T13:00:00+01:00",
+    "images": [
+      "posts/line-04/1-pencil-in/recall/q.jpg"
+    ]
+  },
+  {
+    "id": "l04-recall1-a",
+    "type": "story",
+    "publish_at": "2026-12-29T13:00:01+01:00",
+    "images": [
+      "posts/line-04/1-pencil-in/recall/a.jpg"
+    ]
+  },
+  {
+    "id": "l04-word2",
+    "type": "carousel",
+    "publish_at": "2026-12-29T08:00:00+01:00",
+    "images": [
+      "posts/line-04/2-tentative/01-cover.jpg",
+      "posts/line-04/2-tentative/02-context.jpg",
+      "posts/line-04/2-tentative/03-meaning.jpg",
+      "posts/line-04/2-tentative/04-nuance.jpg",
+      "posts/line-04/2-tentative/05-collocations.jpg",
+      "posts/line-04/2-tentative/06-your-turn.jpg"
+    ],
+    "caption": "Stop 20: tentative 🚇\n\nFor plans that are decided, but only for now. Guess the meaning in the comments, then swipe.\n\nWhat's something tentative in your diary right now?\n\n#englishvocabulary #C1english #advancedenglish #learnenglish #englishwords"
+  },
+  {
+    "id": "l04-recall2-q",
+    "type": "story",
+    "publish_at": "2026-12-30T13:00:00+01:00",
+    "images": [
+      "posts/line-04/2-tentative/recall/q.jpg"
+    ]
+  },
+  {
+    "id": "l04-recall2-a",
+    "type": "story",
+    "publish_at": "2026-12-30T13:00:01+01:00",
+    "images": [
+      "posts/line-04/2-tentative/recall/a.jpg"
+    ]
+  },
+  {
+    "id": "l04-word3",
+    "type": "carousel",
+    "publish_at": "2026-12-30T08:00:00+01:00",
+    "images": [
+      "posts/line-04/3-touch-base/01-cover.jpg",
+      "posts/line-04/3-touch-base/02-context.jpg",
+      "posts/line-04/3-touch-base/03-meaning.jpg",
+      "posts/line-04/3-touch-base/04-nuance.jpg",
+      "posts/line-04/3-touch-base/05-collocations.jpg",
+      "posts/line-04/3-touch-base/06-your-turn.jpg"
+    ],
+    "caption": "Stop 21: touch base 🚇\n\nThe office phrase for a short check-in. Guess the meaning in the comments, then swipe.\n\nWho do you touch base with most at work?\n\n#englishvocabulary #C1english #advancedenglish #learnenglish #englishwords"
+  },
+  {
+    "id": "l04-recall3-q",
+    "type": "story",
+    "publish_at": "2026-12-31T13:00:00+01:00",
+    "images": [
+      "posts/line-04/3-touch-base/recall/q.jpg"
+    ]
+  },
+  {
+    "id": "l04-recall3-a",
+    "type": "story",
+    "publish_at": "2026-12-31T13:00:01+01:00",
+    "images": [
+      "posts/line-04/3-touch-base/recall/a.jpg"
+    ]
+  },
+  {
+    "id": "l04-word4",
+    "type": "carousel",
+    "publish_at": "2026-12-31T08:00:00+01:00",
+    "images": [
+      "posts/line-04/4-iron-out/01-cover.jpg",
+      "posts/line-04/4-iron-out/02-context.jpg",
+      "posts/line-04/4-iron-out/03-meaning.jpg",
+      "posts/line-04/4-iron-out/04-nuance.jpg",
+      "posts/line-04/4-iron-out/05-collocations.jpg",
+      "posts/line-04/4-iron-out/06-your-turn.jpg"
+    ],
+    "caption": "Stop 22: iron out 🚇\n\nFor the last little problems in a plan. Guess the meaning in the comments, then swipe.\n\nWhat would you love to iron out at work in 2027?\n\n#englishvocabulary #C1english #advancedenglish #learnenglish #englishwords"
+  },
+  {
+    "id": "l04-recall4-q",
+    "type": "story",
+    "publish_at": "2027-01-01T13:00:00+01:00",
+    "images": [
+      "posts/line-04/4-iron-out/recall/q.jpg"
+    ]
+  },
+  {
+    "id": "l04-recall4-a",
+    "type": "story",
+    "publish_at": "2027-01-01T13:00:01+01:00",
+    "images": [
+      "posts/line-04/4-iron-out/recall/a.jpg"
+    ]
+  },
+  {
+    "id": "l04-word5",
+    "type": "carousel",
+    "publish_at": "2027-01-01T08:00:00+01:00",
+    "images": [
+      "posts/line-04/5-wrap-up/01-cover.jpg",
+      "posts/line-04/5-wrap-up/02-context.jpg",
+      "posts/line-04/5-wrap-up/03-meaning.jpg",
+      "posts/line-04/5-wrap-up/04-nuance.jpg",
+      "posts/line-04/5-wrap-up/05-collocations.jpg",
+      "posts/line-04/5-wrap-up/06-your-turn.jpg"
+    ],
+    "caption": "Stop 23: wrap up 🚇\n\nHappy New Year! Today, a friendlier way to say finish. Guess the meaning in the comments, then swipe.\n\nHow did you wrap up 2026?\n\n#englishvocabulary #C1english #advancedenglish #learnenglish #englishwords"
+  },
+  {
+    "id": "l04-recall5-q",
+    "type": "story",
+    "publish_at": "2027-01-02T13:00:00+01:00",
+    "images": [
+      "posts/line-04/5-wrap-up/recall/q.jpg"
+    ]
+  },
+  {
+    "id": "l04-recall5-a",
+    "type": "story",
+    "publish_at": "2027-01-02T13:00:01+01:00",
+    "images": [
+      "posts/line-04/5-wrap-up/recall/a.jpg"
+    ]
+  },
+  {
+    "id": "l04-word6",
+    "type": "carousel",
+    "publish_at": "2027-01-02T08:00:00+01:00",
+    "images": [
+      "posts/line-04/6-a-rain-check/01-cover.jpg",
+      "posts/line-04/6-a-rain-check/02-context.jpg",
+      "posts/line-04/6-a-rain-check/03-meaning.jpg",
+      "posts/line-04/6-a-rain-check/04-nuance.jpg",
+      "posts/line-04/6-a-rain-check/05-collocations.jpg",
+      "posts/line-04/6-a-rain-check/06-your-turn.jpg"
+    ],
+    "caption": "Stop 24: a rain check 🚇\n\nThe kind way to say not today, but another time. Guess the meaning in the comments, then swipe.\n\nWhat did you last take a rain check on? Tomorrow: Sunday review, one short story with all six words.\n\n#englishvocabulary #C1english #advancedenglish #learnenglish #englishwords"
+  },
+  {
+    "id": "l04-recall6-q",
+    "type": "story",
+    "publish_at": "2027-01-03T13:00:00+01:00",
+    "images": [
+      "posts/line-04/6-a-rain-check/recall/q.jpg"
+    ]
+  },
+  {
+    "id": "l04-recall6-a",
+    "type": "story",
+    "publish_at": "2027-01-03T13:00:01+01:00",
+    "images": [
+      "posts/line-04/6-a-rain-check/recall/a.jpg"
+    ]
+  },
+  {
+    "id": "l04-story",
+    "type": "carousel",
+    "publish_at": "2027-01-03T09:00:00+01:00",
+    "images": [
+      "posts/line-04/7-story/01-cover.jpg",
+      "posts/line-04/7-story/02-story.jpg"
+    ],
+    "caption": "Line 04 complete: Making plans. One short story with all six words: pencil in, tentative, touch base, iron out, wrap up, a rain check.\n\nWhich one was hardest for you? Tell us below. Tomorrow, Line 05 departs.\n\n#englishvocabulary #C1english #advancedenglish #learnenglish #englishwords"
+  },
+  {
+    "id": "l04-quiz",
+    "type": "carousel",
+    "publish_at": "2027-01-03T19:00:00+01:00",
+    "images": [
+      "posts/line-04/8-quiz/01-cover.jpg",
+      "posts/line-04/8-quiz/02-q1.jpg",
+      "posts/line-04/8-quiz/03-q2.jpg",
+      "posts/line-04/8-quiz/04-q3.jpg",
+      "posts/line-04/8-quiz/05-q4.jpg",
+      "posts/line-04/8-quiz/06-q5.jpg",
+      "posts/line-04/8-quiz/07-q6.jpg",
+      "posts/line-04/8-quiz/08-answers.jpg"
+    ],
+    "caption": "Weekly quiz on last week's words (Line 03). 6 questions, answers on the last card. How many did you get?\n\n#englishvocabulary #C1english #advancedenglish #learnenglish #englishwords"
+  }
+]
