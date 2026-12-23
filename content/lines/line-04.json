@@ -1,0 +1,572 @@
+{
+  "line": 4,
+  "theme": "Making plans",
+  "week_start": "2026-12-28",
+  "words": [
+    {
+      "word": "pencil in",
+      "pos": "phrasal verb",
+      "ipa_uk": "/ˌpensl ˈɪn/",
+      "ipa_us": "/ˌpensl ˈɪn/",
+      "replaces": "plan (not confirmed)",
+      "hook": "Not sure it'll happen? Instead of ~~planning it~~, put it in the diary [[in a way you can rub out]].",
+      "sentences": [
+        "Shall I [[pencil in]] Thursday at ten for the call?",
+        "I've [[pencilled you in]] for dinner on the 3rd.",
+        "Let's [[pencil in]] a date and confirm next week."
+      ],
+      "meanings": [
+        {
+          "label": "Meaning",
+          "text": "To plan something for now, knowing it might change later."
+        },
+        {
+          "label": "Pattern",
+          "text": "pencil **something** in · pencil **someone** in **for** a time · pencil it in"
+        },
+        {
+          "label": "Where to use it",
+          "text": "Diaries, meetings and plans with friends. Very common in British English."
+        }
+      ],
+      "nuance": {
+        "title": "suggest · pencil in · confirm",
+        "subtitle": "How fixed is the plan?",
+        "rows": [
+          {
+            "word": "suggest",
+            "desc": "Offer a time. Nothing is decided.",
+            "example": "I suggested Friday.",
+            "level": 1
+          },
+          {
+            "word": "pencil in",
+            "desc": "Put it in the diary, but it may change.",
+            "example": "I've pencilled it in.",
+            "level": 2
+          },
+          {
+            "word": "confirm",
+            "desc": "Make it final. It's happening.",
+            "example": "Can you confirm the time?",
+            "level": 3
+          }
+        ],
+        "upgrade": {
+          "b2": "I'll plan it, but it isn't confirmed.",
+          "c1": "I'll [[pencil it in]] for now."
+        }
+      },
+      "collocations": [
+        {
+          "main": "pencil {it} in",
+          "rest": "the pronoun goes in the middle"
+        },
+        {
+          "main": "pencil someone in {for}",
+          "rest": "I'll pencil you in for Monday."
+        },
+        {
+          "main": "pencil it in {for now}",
+          "rest": "you'll confirm it later"
+        },
+        {
+          "main": "be pencilled in {for}",
+          "rest": "The launch is pencilled in for May."
+        }
+      ],
+      "your_turn": "What have you [[pencilled in]] for next week?",
+      "recall": {
+        "question": "Which one sounds natural?",
+        "a": "Let's pencil in it for Friday.",
+        "b": "Let's pencil it in for Friday.",
+        "answer": "B",
+        "why": "With a pronoun, it goes in the middle: **pencil it in**."
+      },
+      "caption": "Stop 19: pencil in 🚇\n\nNew line, new year on the way: this week is all about making plans. Today, plans that aren't quite fixed yet. Guess the meaning in the comments, then swipe.\n\nWhat have you pencilled in for January?"
+    },
+    {
+      "word": "tentative",
+      "pos": "adjective",
+      "ipa_uk": "/ˈtentətɪv/",
+      "ipa_us": "/ˈtentətɪv/",
+      "replaces": "not final",
+      "hook": "Some plans are ~~not final~~ yet. Here's a [[more precise adjective]] for a plan that could still change.",
+      "sentences": [
+        "We've got a [[tentative]] date for the launch: 14 March.",
+        "It's only [[tentative]], so don't book your flights yet.",
+        "She gave me a [[tentative]] yes, but she'll confirm tomorrow."
+      ],
+      "meanings": [
+        {
+          "label": "Meaning",
+          "text": "Not definite or certain yet. It could still change."
+        },
+        {
+          "label": "Pattern",
+          "text": "a tentative **date** · a tentative **plan** · tentatively (adverb)"
+        },
+        {
+          "label": "Second sense",
+          "text": "Also: not confident. A tentative smile, a tentative first step."
+        }
+      ],
+      "nuance": {
+        "title": "rough · tentative · definite",
+        "subtitle": "How certain is it?",
+        "rows": [
+          {
+            "word": "rough",
+            "desc": "A general idea. Details not decided.",
+            "example": "A rough plan for Saturday.",
+            "level": 1
+          },
+          {
+            "word": "tentative",
+            "desc": "Decided for now, but it could change.",
+            "example": "A tentative date: Friday.",
+            "level": 2
+          },
+          {
+            "word": "definite",
+            "desc": "Fixed. You can count on it.",
+            "example": "Is that definite?",
+            "level": 3
+          }
+        ],
+        "upgrade": {
+          "b2": "The date isn't final yet.",
+          "c1": "The date is still [[tentative]]."
+        }
+      },
+      "collocations": [
+        {
+          "main": "a tentative {date}",
+          "rest": "also: plan, agreement, booking"
+        },
+        {
+          "main": "{tentatively} scheduled",
+          "rest": "the adverb, very common at work"
+        },
+        {
+          "main": "a tentative {yes}",
+          "rest": "yes, but not a promise"
+        },
+        {
+          "main": "{only} tentative",
+          "rest": "It's only tentative for now."
+        }
+      ],
+      "your_turn": "What's one [[tentative]] plan you have for next year?",
+      "recall": {
+        "question": "Which one sounds natural?",
+        "a": "The meeting is tentatively set for Monday.",
+        "b": "The meeting is tentative set for Monday.",
+        "answer": "A",
+        "why": "Before a verb form like **set**, use the adverb: tentatively."
+      },
+      "caption": "Stop 20: tentative 🚇\n\nFor plans that are decided, but only for now. Guess the meaning in the comments, then swipe.\n\nWhat's something tentative in your diary right now?"
+    },
+    {
+      "word": "touch base",
+      "pos": "expression",
+      "ipa_uk": "/ˌtʌtʃ ˈbeɪs/",
+      "ipa_us": "/ˌtʌtʃ ˈbeɪs/",
+      "replaces": "have a quick chat",
+      "hook": "Need ~~a quick chat~~ to check how things are going? Office English has a [[two-word phrase]] for that.",
+      "sentences": [
+        "Let's [[touch base]] on Friday and see where we are.",
+        "I just wanted to [[touch base]] about the new timetable.",
+        "We should [[touch base]] after the holidays. Coffee?"
+      ],
+      "meanings": [
+        {
+          "label": "Meaning",
+          "text": "To contact someone briefly to check on something or share news."
+        },
+        {
+          "label": "Pattern",
+          "text": "touch base **with** someone · touch base **about** or **on** something"
+        },
+        {
+          "label": "Where to use it",
+          "text": "Work emails, calls and chats. With friends, it can sound a bit like office talk."
+        }
+      ],
+      "nuance": {
+        "title": "check in · touch base · catch up",
+        "subtitle": "How long is the conversation?",
+        "rows": [
+          {
+            "word": "check in",
+            "desc": "A very quick message to see if all's OK.",
+            "example": "Just checking in!",
+            "level": 1
+          },
+          {
+            "word": "touch base",
+            "desc": "Short contact to update each other.",
+            "example": "Let's touch base on Monday.",
+            "level": 2
+          },
+          {
+            "word": "catch up",
+            "desc": "A longer chat to hear all the news.",
+            "example": "We must catch up soon!",
+            "level": 3
+          }
+        ],
+        "upgrade": {
+          "b2": "Let's talk quickly next week.",
+          "c1": "Let's [[touch base]] next week."
+        }
+      },
+      "collocations": [
+        {
+          "main": "touch base {with}",
+          "rest": "touch base with the team"
+        },
+        {
+          "main": "{just wanted to} touch base",
+          "rest": "a classic email opener"
+        },
+        {
+          "main": "touch base {about}",
+          "rest": "also: touch base on the budget"
+        },
+        {
+          "main": "touch base {again}",
+          "rest": "after the holidays, next week"
+        }
+      ],
+      "your_turn": "Who do you need to [[touch base]] with before January? Why?",
+      "recall": {
+        "question": "Which one is correct?",
+        "a": "Let's touch the base with Sam.",
+        "b": "Let's touch base with Sam.",
+        "answer": "B",
+        "why": "No article: **touch base with** someone."
+      },
+      "caption": "Stop 21: touch base 🚇\n\nThe office phrase for a short check-in. Guess the meaning in the comments, then swipe.\n\nWho do you touch base with most at work?"
+    },
+    {
+      "word": "iron out",
+      "pos": "phrasal verb",
+      "ipa_uk": "/ˌaɪən ˈaʊt/",
+      "ipa_us": "/ˌaɪərn ˈaʊt/",
+      "replaces": "solve small problems",
+      "hook": "The plan is good, but there are ~~small problems to solve~~. Smooth them out, [[like creases in a shirt]].",
+      "sentences": [
+        "We still need to [[iron out]] a few details.",
+        "Let's [[iron out]] the problems before the client sees it.",
+        "They [[ironed out]] their differences over a long lunch."
+      ],
+      "meanings": [
+        {
+          "label": "Meaning",
+          "text": "To solve small problems or differences so things go smoothly."
+        },
+        {
+          "label": "Pattern",
+          "text": "iron out **the details** · iron **them** out · iron out **differences**"
+        },
+        {
+          "label": "Where to use it",
+          "text": "Plans, projects and even disagreements. Usually small problems you can fix."
+        }
+      ],
+      "nuance": {
+        "title": "iron out · sort out · tackle",
+        "subtitle": "How big is the problem?",
+        "rows": [
+          {
+            "word": "iron out",
+            "desc": "Small details that need smoothing.",
+            "example": "A few things to iron out.",
+            "level": 1
+          },
+          {
+            "word": "sort out",
+            "desc": "A problem, big or small, that needs solving.",
+            "example": "I'll sort it out today.",
+            "level": 2
+          },
+          {
+            "word": "tackle",
+            "desc": "A big, difficult problem you face directly.",
+            "example": "We need to tackle the delays.",
+            "level": 3
+          }
+        ],
+        "upgrade": {
+          "b2": "We need to solve some small problems.",
+          "c1": "We need to [[iron out]] a few problems."
+        }
+      },
+      "collocations": [
+        {
+          "main": "iron out {the details}",
+          "rest": "the most common partner"
+        },
+        {
+          "main": "iron out {the kinks}",
+          "rest": "also: the bugs, any problems"
+        },
+        {
+          "main": "iron out {differences}",
+          "rest": "when two people disagree"
+        },
+        {
+          "main": "iron {them} out",
+          "rest": "a pronoun goes in the middle"
+        }
+      ],
+      "your_turn": "What's one detail you need to [[iron out]] before the new year?",
+      "recall": {
+        "question": "Which one sounds natural?",
+        "a": "We need to iron out a few details.",
+        "b": "We need to iron a few details.",
+        "answer": "A",
+        "why": "Without **out**, iron is only for clothes."
+      },
+      "caption": "Stop 22: iron out 🚇\n\nFor the last little problems in a plan. Guess the meaning in the comments, then swipe.\n\nWhat would you love to iron out at work in 2027?"
+    },
+    {
+      "word": "wrap up",
+      "pos": "phrasal verb",
+      "ipa_uk": "/ˌræp ˈʌp/",
+      "ipa_us": "/ˌræp ˈʌp/",
+      "replaces": "finish",
+      "hook": "Time to ~~finish~~ the meeting, the project or the year? There's a [[friendlier phrasal verb]] for it.",
+      "sentences": [
+        "Let's [[wrap up]] here. Thanks, everyone.",
+        "I'll [[wrap up]] the report and send it by five.",
+        "We [[wrapped up]] the evening with fireworks at midnight."
+      ],
+      "meanings": [
+        {
+          "label": "Meaning",
+          "text": "To finish something, like a meeting, a task or an event."
+        },
+        {
+          "label": "Pattern",
+          "text": "wrap up **something** · wrap **it** up · wrap up **here**"
+        },
+        {
+          "label": "Second sense",
+          "text": "Also: put on warm clothes. Wrap up, it's freezing!"
+        }
+      ],
+      "nuance": {
+        "title": "end · wrap up · round off",
+        "subtitle": "How does it finish?",
+        "rows": [
+          {
+            "word": "end",
+            "desc": "Stop. Neutral, sometimes sudden.",
+            "example": "The meeting ended at six.",
+            "level": 0
+          },
+          {
+            "word": "wrap up",
+            "desc": "Finish and bring everything together.",
+            "example": "Let's wrap up for today.",
+            "level": 0
+          },
+          {
+            "word": "round off",
+            "desc": "Finish nicely, with something extra.",
+            "example": "We rounded off with cake.",
+            "level": 0
+          }
+        ],
+        "upgrade": {
+          "b2": "Let's finish the meeting now.",
+          "c1": "Let's [[wrap up]] the meeting."
+        }
+      },
+      "collocations": [
+        {
+          "main": "{let's} wrap up",
+          "rest": "the classic way to end a meeting"
+        },
+        {
+          "main": "wrap {things} up",
+          "rest": "also: wrap it up"
+        },
+        {
+          "main": "wrap up {the year}",
+          "rest": "also: the week, the project"
+        },
+        {
+          "main": "wrap up {warm}",
+          "rest": "the other meaning: dress for cold"
+        }
+      ],
+      "your_turn": "How did you [[wrap up]] last year? One sentence.",
+      "recall": {
+        "question": "Which one sounds natural?",
+        "a": "We wrapped up the meeting early.",
+        "b": "We wrapped the meeting early.",
+        "answer": "A",
+        "why": "To mean finish, you need **up**: wrap up."
+      },
+      "caption": "Stop 23: wrap up 🚇\n\nHappy New Year! Today, a friendlier way to say finish. Guess the meaning in the comments, then swipe.\n\nHow did you wrap up 2026?"
+    },
+    {
+      "word": "a rain check",
+      "pos": "noun",
+      "ipa_uk": "/ə ˈreɪn tʃek/",
+      "ipa_us": "/ə ˈreɪn tʃek/",
+      "replaces": "maybe another day",
+      "hook": "Can't make it, but ~~want to go another day~~? Say no kindly and [[keep the invitation open]].",
+      "sentences": [
+        "Can I take a [[rain check]] on drinks? I'm exhausted.",
+        "Sorry, I'll have to take a [[rain check]] on tonight's party.",
+        "Mind if I take a [[rain check]] on today's meeting?"
+      ],
+      "meanings": [
+        {
+          "label": "Meaning",
+          "text": "Saying no to an invitation now, but hoping to accept it another time."
+        },
+        {
+          "label": "Pattern",
+          "text": "take a rain check **on** something · Can I take a rain check?"
+        },
+        {
+          "label": "Where to use it",
+          "text": "Informal. Friends and friendly colleagues. Originally American, now common everywhere."
+        }
+      ],
+      "nuance": {
+        "title": "turn down · a rain check · cancel",
+        "subtitle": "How do you say no?",
+        "rows": [
+          {
+            "word": "turn down",
+            "desc": "Say no. The invitation is gone.",
+            "example": "She turned down the offer.",
+            "level": 0
+          },
+          {
+            "word": "a rain check",
+            "desc": "No for now, but yes to another time.",
+            "example": "Rain check? Next week?",
+            "level": 0
+          },
+          {
+            "word": "cancel",
+            "desc": "Stop a plan that was already fixed.",
+            "example": "We had to cancel.",
+            "level": 0
+          }
+        ],
+        "upgrade": {
+          "b2": "I can't come. Maybe another day?",
+          "c1": "Can I take a [[rain check]]?"
+        }
+      },
+      "collocations": [
+        {
+          "main": "{take} a rain check",
+          "rest": "the most common verb"
+        },
+        {
+          "main": "a rain check {on}",
+          "rest": "on dinner, on the drinks"
+        },
+        {
+          "main": "{Can I take} a rain check?",
+          "rest": "the polite question"
+        },
+        {
+          "main": "{Rain check?}",
+          "rest": "the short text message version"
+        }
+      ],
+      "your_turn": "Write a message to a friend: take a [[rain check]] politely.",
+      "recall": {
+        "question": "Which one is correct?",
+        "a": "Can I take a rain check for dinner?",
+        "b": "Can I take a rain check on dinner?",
+        "answer": "B",
+        "why": "You take a rain check **on** something."
+      },
+      "caption": "Stop 24: a rain check 🚇\n\nThe kind way to say not today, but another time. Guess the meaning in the comments, then swipe.\n\nWhat did you last take a rain check on? Tomorrow: Sunday review, one short story with all six words."
+    }
+  ],
+  "story": {
+    "title": "Plan B",
+    "text": "In December my friends and I made a [[tentative]] plan: a weekend in the mountains. We [[pencilled in]] the first Saturday of January and agreed to [[touch base]] after Christmas. The call took an hour. We had to [[iron out]] the details: who's driving, who's cooking, who snores. Finally we [[wrapped up]] with a vote. The result? Everyone wanted to take a [[rain check]]. It was too cold. We booked a table at the café round the corner instead. Same plan next year, probably."
+  },
+  "quiz": {
+    "lines": [
+      3
+    ],
+    "questions": [
+      {
+        "prompt": "Her criticism was tough but ______. I learnt a lot.",
+        "options": [
+          "destructive",
+          "constructive",
+          "constructing"
+        ],
+        "answer": "B",
+        "why": "Constructive = meant to help you improve."
+      },
+      {
+        "prompt": "Which reply means exactly right?",
+        "options": [
+          "That's on the spot.",
+          "That's on spot.",
+          "That's spot on."
+        ],
+        "option_size": 38,
+        "answer": "C",
+        "why": "Spot on = exactly right."
+      },
+      {
+        "prompt": "Sorry to ______, but there's a typo in the title.",
+        "options": [
+          "nitpick",
+          "nitpicking",
+          "nitpicked"
+        ],
+        "answer": "A",
+        "why": "After sorry to, use the base verb."
+      },
+      {
+        "prompt": "Which change is the biggest?",
+        "hint": "How much are you changing?",
+        "options": [
+          "tweak",
+          "fine-tune",
+          "overhaul"
+        ],
+        "answer": "C",
+        "why": "An overhaul changes almost everything."
+      },
+      {
+        "prompt": "I've flagged the problem ______ my manager.",
+        "options": [
+          "to",
+          "at",
+          "for"
+        ],
+        "answer": "A",
+        "why": "You flag something to someone."
+      },
+      {
+        "prompt": "Thanks for the ______! I'll leave earlier.",
+        "options": [
+          "head-up",
+          "heads-up",
+          "heads-on"
+        ],
+        "answer": "B",
+        "why": "Always plural heads: a heads-up."
+      }
+    ]
+  }
+}
