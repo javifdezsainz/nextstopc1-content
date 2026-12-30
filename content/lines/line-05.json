@@ -1,0 +1,600 @@
+{
+  "line": 5,
+  "theme": "Money",
+  "week_start": "2027-01-04",
+  "words": [
+    {
+      "word": "tight",
+      "pos": "adjective",
+      "ipa_uk": "/taɪt/",
+      "ipa_us": "/taɪt/",
+      "replaces": "not much money",
+      "hook": "After the holidays, there's ~~not much money~~ left? Here's the [[short, everyday word]] for that feeling.",
+      "sentences": [
+        "Money's a bit [[tight]] this month, so I'm staying in.",
+        "Budgets are [[tight]] this year, so no new laptops.",
+        "We were on a [[tight]] budget, but the trip was still great."
+      ],
+      "meanings": [
+        {
+          "label": "Meaning",
+          "text": "When there isn't much money, time or space to spare."
+        },
+        {
+          "label": "Pattern",
+          "text": "money **is tight** · a **tight budget** · things are a bit tight"
+        },
+        {
+          "label": "Second sense",
+          "text": "Also time: a tight deadline, a tight schedule. Very little room."
+        }
+      ],
+      "nuance": {
+        "title": "tight · short of · broke",
+        "subtitle": "How little money is there?",
+        "rows": [
+          {
+            "word": "tight",
+            "desc": "Some money, but nothing extra.",
+            "example": "Money's tight right now.",
+            "level": 1
+          },
+          {
+            "word": "short of",
+            "desc": "Not quite enough for what you need.",
+            "example": "I'm a bit short of cash.",
+            "level": 2
+          },
+          {
+            "word": "broke",
+            "desc": "No money at all. Informal.",
+            "example": "I'm totally broke!",
+            "level": 3
+          }
+        ],
+        "upgrade": {
+          "b2": "I don't have much money this month.",
+          "c1": "Money's a bit [[tight]] this month."
+        }
+      },
+      "collocations": [
+        {
+          "main": "money is {tight}",
+          "rest": "the most common way to say it"
+        },
+        {
+          "main": "a tight {budget}",
+          "rest": "also: a tight schedule, deadline"
+        },
+        {
+          "main": "{a bit} tight",
+          "rest": "softer and very British"
+        },
+        {
+          "main": "{on} a tight budget",
+          "rest": "We travelled on a tight budget."
+        }
+      ],
+      "your_turn": "When was money [[tight]] for you? What did you do?",
+      "recall": {
+        "question": "Which one sounds natural?",
+        "a": "Money is a bit tight this month.",
+        "b": "Money is a bit tightly this month.",
+        "answer": "A",
+        "why": "After **be**, use the adjective: money is tight."
+      },
+      "caption": "Stop 25: tight 🚇\n\nNew line, new year: this week is all about money. Today, the word for when there isn't much of it. Guess the meaning in the comments, then swipe.\n\nIs money a bit tight for you after the holidays?"
+    },
+    {
+      "word": "cut back on",
+      "pos": "phrasal verb",
+      "ipa_uk": "/ˌkʌt ˈbæk ɒn/",
+      "ipa_us": "/ˌkʌt ˈbæk ɑːn/",
+      "replaces": "spend less on",
+      "cover_size": 190,
+      "hook": "New year, smaller budget? Instead of ~~spending less on~~ things, try this [[three-word phrasal verb]].",
+      "sentences": [
+        "I'm trying to [[cut back on]] takeaways this month.",
+        "The company is [[cutting back on]] travel this year.",
+        "I've [[cut back on]] coffee. Two a day, not five."
+      ],
+      "meanings": [
+        {
+          "label": "Meaning",
+          "text": "To spend less on something, or to use or do less of it."
+        },
+        {
+          "label": "Pattern",
+          "text": "cut back **on** something · cut back (with no object)"
+        },
+        {
+          "label": "Where to use it",
+          "text": "Money, food, habits, work costs. Neutral: fine at work and with friends."
+        }
+      ],
+      "nuance": {
+        "title": "save on · cut back on · give up",
+        "subtitle": "How much do you change?",
+        "rows": [
+          {
+            "word": "save on",
+            "desc": "Pay less for the same thing.",
+            "example": "Save on your energy bills.",
+            "level": 1
+          },
+          {
+            "word": "cut back on",
+            "desc": "Buy or use less of it.",
+            "example": "Cut back on snacks.",
+            "level": 2
+          },
+          {
+            "word": "give up",
+            "desc": "Stop completely.",
+            "example": "I've given up sugar.",
+            "level": 3
+          }
+        ],
+        "upgrade": {
+          "b2": "I'm going to spend less on clothes.",
+          "c1": "I'm going to [[cut back on]] clothes."
+        }
+      },
+      "collocations": [
+        {
+          "main": "cut back on {spending}",
+          "rest": "also: costs, expenses"
+        },
+        {
+          "main": "cut back on {sugar}",
+          "rest": "also: coffee, screen time"
+        },
+        {
+          "main": "{have to} cut back",
+          "rest": "no object: We have to cut back."
+        },
+        {
+          "main": "{cutbacks}",
+          "rest": "the noun, often at work"
+        }
+      ],
+      "your_turn": "What would you like to [[cut back on]] this year?",
+      "recall": {
+        "question": "Which one is correct?",
+        "a": "I'm cutting back coffee.",
+        "b": "I'm cutting back on coffee.",
+        "answer": "B",
+        "why": "With an object, you need **on**: cut back on coffee."
+      },
+      "caption": "Stop 26: cut back on 🚇\n\nJanuary is the month of smaller budgets. Today, the phrasal verb everyone uses. Guess the meaning in the comments, then swipe.\n\nWhat are you cutting back on this January?"
+    },
+    {
+      "word": "pricey",
+      "pos": "adjective",
+      "ipa_uk": "/ˈpraɪsi/",
+      "ipa_us": "/ˈpraɪsi/",
+      "replaces": "expensive",
+      "hook": "Lovely place, but a bit ~~expensive~~? Native speakers often reach for this [[friendlier, everyday word]].",
+      "sentences": [
+        "That café is nice, but it's a bit [[pricey]].",
+        "Flights get really [[pricey]] in August, so book early.",
+        "The hotel was [[pricey]], but worth every penny."
+      ],
+      "meanings": [
+        {
+          "label": "Meaning",
+          "text": "Expensive. Often a little more than you'd like to pay."
+        },
+        {
+          "label": "Pattern",
+          "text": "a bit **pricey** · **pricier** than · the **priciest** one"
+        },
+        {
+          "label": "Where to use it",
+          "text": "Informal and friendly. Great for chats and reviews, not formal letters."
+        }
+      ],
+      "nuance": {
+        "title": "reasonable · pricey · extortionate",
+        "subtitle": "How much does it cost?",
+        "rows": [
+          {
+            "word": "reasonable",
+            "desc": "A fair price. Not cheap, not expensive.",
+            "example": "The prices are reasonable.",
+            "level": 1
+          },
+          {
+            "word": "pricey",
+            "desc": "More than you'd like to pay.",
+            "example": "It's a bit pricey.",
+            "level": 2
+          },
+          {
+            "word": "extortionate",
+            "desc": "Far too expensive. Almost unfair.",
+            "example": "Rents there are extortionate!",
+            "level": 3
+          }
+        ],
+        "upgrade": {
+          "b2": "It's good, but it's quite expensive.",
+          "c1": "It's good, but a bit [[pricey]]."
+        }
+      },
+      "collocations": [
+        {
+          "main": "{a bit} pricey",
+          "rest": "the softest way to say it"
+        },
+        {
+          "main": "pricey {for}",
+          "rest": "pricey for a sandwich"
+        },
+        {
+          "main": "{the pricier} option",
+          "rest": "the comparative: pricier"
+        },
+        {
+          "main": "pricey {but worth it}",
+          "rest": "a classic review line"
+        }
+      ],
+      "your_turn": "What's [[pricey]] but always worth it, for you?",
+      "recall": {
+        "question": "Which one sounds more natural?",
+        "a": "Dear Sir, your fees are rather pricey.",
+        "b": "This café's a bit pricey, isn't it?",
+        "answer": "B",
+        "why": "Pricey is informal: great in a chat, odd in a formal letter."
+      },
+      "caption": "Stop 27: pricey 🚇\n\nThe everyday word for things that cost a bit too much. Guess the meaning in the comments, then swipe.\n\nWhat's the priciest coffee you've ever bought?"
+    },
+    {
+      "word": "a rip-off",
+      "pos": "noun",
+      "ipa_uk": "/ə ˈrɪp ɒf/",
+      "ipa_us": "/ə ˈrɪp ɑːf/",
+      "replaces": "too expensive and unfair",
+      "hook": "Paid ~~far too much~~ and feel a bit cheated? There's a [[short, punchy noun]] for that.",
+      "sentences": [
+        "Eight euros for a coffee? What a [[rip-off]]!",
+        "The airport taxi was a total [[rip-off]].",
+        "Don't buy it at the station. It's a [[rip-off]]."
+      ],
+      "meanings": [
+        {
+          "label": "Meaning",
+          "text": "Something that costs much more than it should. It feels unfair."
+        },
+        {
+          "label": "Pattern",
+          "text": "**a** rip-off · What a rip-off! · rip someone **off** (the verb)"
+        },
+        {
+          "label": "Where to use it",
+          "text": "Informal. With friends and in reviews, not in a formal complaint."
+        }
+      ],
+      "nuance": {
+        "title": "a bargain · good value · a rip-off",
+        "subtitle": "Was it worth the money?",
+        "rows": [
+          {
+            "word": "a bargain",
+            "desc": "Cheaper than expected. You won.",
+            "example": "It was a real bargain.",
+            "level": 0
+          },
+          {
+            "word": "good value",
+            "desc": "A fair price for what you get.",
+            "example": "The menu is good value.",
+            "level": 0
+          },
+          {
+            "word": "a rip-off",
+            "desc": "Far too expensive. You lost.",
+            "example": "That was a rip-off.",
+            "level": 0
+          }
+        ],
+        "upgrade": {
+          "b2": "It was too expensive. It wasn't fair.",
+          "c1": "It was a total [[rip-off]]."
+        }
+      },
+      "collocations": [
+        {
+          "main": "{a total} rip-off",
+          "rest": "also: a complete rip-off"
+        },
+        {
+          "main": "{What a} rip-off!",
+          "rest": "the classic reaction"
+        },
+        {
+          "main": "{get} ripped off",
+          "rest": "the verb: I got ripped off."
+        },
+        {
+          "main": "rip-off {prices}",
+          "rest": "also: rip-off fees"
+        }
+      ],
+      "your_turn": "What's the biggest [[rip-off]] you've ever paid for?",
+      "recall": {
+        "question": "Which one is correct?",
+        "a": "The taxi driver ripped us off.",
+        "b": "The taxi driver ripped off us.",
+        "answer": "A",
+        "why": "With a pronoun, it goes in the middle: **rip us off**."
+      },
+      "caption": "Stop 28: a rip-off 🚇\n\nFor when the price isn't just high, but unfair. Guess the meaning in the comments, then swipe.\n\nWhat's the worst rip-off you've seen on holiday?"
+    },
+    {
+      "word": "break the bank",
+      "pos": "expression",
+      "ipa_uk": "/ˌbreɪk ðə ˈbæŋk/",
+      "ipa_us": "/ˌbreɪk ðə ˈbæŋk/",
+      "replaces": "cost too much",
+      "cover_size": 190,
+      "hook": "Want something nice that won't ~~cost too much~~? This [[three-word expression]] almost always comes with not.",
+      "sentences": [
+        "A weekend away doesn't have to [[break the bank]].",
+        "Let's get her a gift that won't [[break the bank]].",
+        "One dinner out won't [[break the bank]], honestly."
+      ],
+      "meanings": [
+        {
+          "label": "Meaning",
+          "text": "To cost more than you can afford."
+        },
+        {
+          "label": "Pattern",
+          "text": "**won't** break the bank · **without** breaking the bank"
+        },
+        {
+          "label": "Where to use it",
+          "text": "Mostly negative, to say something is affordable. Friends, work, adverts."
+        }
+      ],
+      "nuance": {
+        "title": "affordable · break the bank · cost a fortune",
+        "subtitle": "How much will it hurt?",
+        "rows": [
+          {
+            "word": "affordable",
+            "desc": "You can pay without problems.",
+            "example": "It's very affordable.",
+            "level": 1
+          },
+          {
+            "word": "break the bank",
+            "desc": "Too much for your budget.",
+            "example": "It won't break the bank.",
+            "level": 2
+          },
+          {
+            "word": "cost a fortune",
+            "desc": "A huge amount of money.",
+            "example": "That car cost a fortune.",
+            "level": 3
+          }
+        ],
+        "upgrade": {
+          "b2": "It's not too expensive for us.",
+          "c1": "It won't [[break the bank]]."
+        }
+      },
+      "collocations": [
+        {
+          "main": "{won't} break the bank",
+          "rest": "the most common form"
+        },
+        {
+          "main": "{doesn't have to} break the bank",
+          "rest": "great for tips and adverts"
+        },
+        {
+          "main": "{without} breaking the bank",
+          "rest": "eat well without breaking the bank"
+        },
+        {
+          "main": "{shouldn't} break the bank",
+          "rest": "a polite guess about price"
+        }
+      ],
+      "your_turn": "What's a treat that doesn't [[break the bank]] for you?",
+      "recall": {
+        "question": "Which one sounds natural?",
+        "a": "It won't break the bank.",
+        "b": "It won't break a bank.",
+        "answer": "A",
+        "why": "It's a fixed phrase: always **the** bank."
+      },
+      "caption": "Stop 29: break the bank 🚇\n\nAn expression you'll mostly hear with not. Guess the meaning in the comments, then swipe.\n\nWhat's your favourite plan that doesn't break the bank?"
+    },
+    {
+      "word": "splash out",
+      "pos": "phrasal verb",
+      "ipa_uk": "/ˌsplæʃ ˈaʊt/",
+      "ipa_us": "/ˌsplæʃ ˈaʊt/",
+      "replaces": "spend a lot (on a treat)",
+      "hook": "Sometimes you ~~spend a lot of money~~ on purpose, just to enjoy it. That has [[its own happy phrasal verb]].",
+      "sentences": [
+        "We [[splashed out]] on a really nice dinner for her birthday.",
+        "I don't usually [[splash out]], but these boots were worth it.",
+        "The company [[splashed out]] on a party for the whole team."
+      ],
+      "meanings": [
+        {
+          "label": "Meaning",
+          "text": "To spend a lot of money on something nice, usually a treat."
+        },
+        {
+          "label": "Pattern",
+          "text": "splash out **on** something · really splash out"
+        },
+        {
+          "label": "Where to use it",
+          "text": "Informal and positive. You chose to spend, and you're happy about it."
+        }
+      ],
+      "nuance": {
+        "title": "treat yourself · splash out · go overboard",
+        "subtitle": "How much do you spend?",
+        "rows": [
+          {
+            "word": "treat yourself",
+            "desc": "Buy something nice, small or big.",
+            "example": "Treat yourself to a cake.",
+            "level": 1
+          },
+          {
+            "word": "splash out",
+            "desc": "Spend a lot on something special.",
+            "example": "We splashed out on champagne.",
+            "level": 2
+          },
+          {
+            "word": "go overboard",
+            "desc": "Spend too much. You lost control.",
+            "example": "I went overboard in the sales.",
+            "level": 3
+          }
+        ],
+        "upgrade": {
+          "b2": "We spent a lot of money on the hotel.",
+          "c1": "We [[splashed out]] on the hotel."
+        }
+      },
+      "collocations": [
+        {
+          "main": "splash out {on}",
+          "rest": "on a holiday, on new shoes"
+        },
+        {
+          "main": "{really} splash out",
+          "rest": "for a big occasion"
+        },
+        {
+          "main": "{decide to} splash out",
+          "rest": "you chose it, no regrets"
+        },
+        {
+          "main": "{can't afford to} splash out",
+          "rest": "the January version"
+        }
+      ],
+      "your_turn": "What would you [[splash out]] on if money weren't tight?",
+      "recall": {
+        "question": "Which one is correct?",
+        "a": "We splashed out on a new sofa.",
+        "b": "We splashed out a new sofa.",
+        "answer": "A",
+        "why": "You splash out **on** something."
+      },
+      "caption": "Stop 30: splash out 🚇\n\nThe happy side of money: spending a lot, on purpose. Guess the meaning in the comments, then swipe.\n\nWhat was the last thing you splashed out on? Tomorrow: Sunday review, one short story with all six words."
+    }
+  ],
+  "story": {
+    "title": "Payday",
+    "text": "January. Money was [[tight]], so I made a plan to [[cut back on]] everything: no takeaways, no taxis, no [[pricey]] coffees. It went well for nine days. Then my friend showed me a jacket online: sixty per cent off. 'It won't [[break the bank]],' she said. It arrived. It was too small, and sending it back cost twenty euros. What a [[rip-off]]. So on payday I [[splashed out]] on the one thing that always makes me happy: a very large pizza. Shared, of course. I'm cutting back."
+  },
+  "quiz": {
+    "lines": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "questions": [
+      {
+        "prompt": "Sorry, I can't talk now. I'm completely ______.",
+        "options": [
+          "swamped",
+          "swamping",
+          "swamp"
+        ],
+        "answer": "A",
+        "why": "Swamped = with far too much to do."
+      },
+      {
+        "prompt": "Which one is correct?",
+        "options": [
+          "I need to catch up my emails.",
+          "I need to catch on my emails.",
+          "I need to catch up on my emails."
+        ],
+        "option_size": 38,
+        "answer": "C",
+        "why": "You catch up on things you haven't done."
+      },
+      {
+        "prompt": "I have some ______ about the new plan.",
+        "options": [
+          "reserves",
+          "reservations",
+          "reservation"
+        ],
+        "answer": "B",
+        "why": "Plural: have reservations about something."
+      },
+      {
+        "prompt": "Which argument convinces you most?",
+        "hint": "How convincing is it?",
+        "options": [
+          "a weak argument",
+          "a fair argument",
+          "a compelling argument"
+        ],
+        "option_size": 38,
+        "answer": "C",
+        "why": "Compelling = so convincing you want to agree."
+      },
+      {
+        "prompt": "Which change is the smallest?",
+        "hint": "How much are you changing?",
+        "options": [
+          "overhaul",
+          "rewrite",
+          "fine-tune"
+        ],
+        "answer": "C",
+        "why": "Fine-tune = small changes to make it perfect."
+      },
+      {
+        "prompt": "I don't want to ______, but the date's wrong.",
+        "options": [
+          "nitpicking",
+          "nitpick",
+          "nitpicked"
+        ],
+        "answer": "B",
+        "why": "After want to, use the base verb."
+      },
+      {
+        "prompt": "Which one is correct?",
+        "options": [
+          "Let's touch base with Sam.",
+          "Let's touch the base with Sam.",
+          "Let's touch base to Sam."
+        ],
+        "option_size": 38,
+        "answer": "A",
+        "why": "No article: touch base with someone."
+      },
+      {
+        "prompt": "Can I take a rain check ______ dinner?",
+        "options": [
+          "for",
+          "on",
+          "at"
+        ],
+        "answer": "B",
+        "why": "You take a rain check on something."
+      }
+    ]
+  }
+}
